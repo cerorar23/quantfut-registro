@@ -663,3 +663,4 @@ Verificar: `python -m qf.publish.hashchain verify`
 | 2026-11-28 fr.ligue_1:2627:nice-troyes:20261128 | 1 | 0 | `4891314b2b701617…` | `0ccfdbb6ee80de78…` |
 | 2026-11-28 es.laliga2:2627:valladolid-realsocieda:20261128 | 1 | 0 | `933f9a45e19402ec…` | `278331235748efc0…` |
 | 2026-11-28 es.laliga:2627:realmadrid-alaves:20261128 | 1 | 0 | `ba6a45bc4287c573…` | `5a6b51f612f7692d…` |
+| 2026-11-28 nl.eredivisie:2627:cambuur-spartarotte:20261128 | 1 | 0 | `5cd32b6583fadf08…` | `9b1a900ab16f65bb…` |
