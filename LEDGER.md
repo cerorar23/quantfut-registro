@@ -662,3 +662,4 @@ Verificar: `python -m qf.publish.hashchain verify`
 | 2026-11-28 fr.ligue_1:2627:parissg-lorient:20261128 | 1 | 0 | `012000901618d238…` | `e054cda4f25b8701…` |
 | 2026-11-28 fr.ligue_1:2627:nice-troyes:20261128 | 1 | 0 | `4891314b2b701617…` | `0ccfdbb6ee80de78…` |
 | 2026-11-28 es.laliga2:2627:valladolid-realsocieda:20261128 | 1 | 0 | `933f9a45e19402ec…` | `278331235748efc0…` |
+| 2026-11-28 es.laliga:2627:realmadrid-alaves:20261128 | 1 | 0 | `ba6a45bc4287c573…` | `5a6b51f612f7692d…` |
