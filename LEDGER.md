@@ -667,3 +667,4 @@ Verificar: `python -m qf.publish.hashchain verify`
 | 2026-11-28 pt.primeira:2627:guimaraes-estrela:20261128 | 1 | 0 | `e440d784cb45c738…` | `d166efd9106ddd74…` |
 | 2026-11-28 ed0460f3-cf39-4b25-9ca0-5ac18b7a4e9b | 0 | 1 | `5358ab15135d3a3f…` | `5d1492e242ac29c2…` |
 | 2026-11-28 ar.primera:2627:velezsarsfi-independient:20261128 | 1 | 0 | `36c9d046bf8e3d26…` | `b6df5b7faf15ee87…` |
+| 2026-11-29 br.serie_a:2627:botafogorj-bahia:20261129 | 1 | 0 | `275aea91ce7249a9…` | `481c9c84a80d7240…` |
