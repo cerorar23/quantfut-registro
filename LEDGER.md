@@ -658,3 +658,4 @@ Verificar: `python -m qf.publish.hashchain verify`
 | 2026-11-28 it.serie_b:2627:palermo-benevento:20261128 | 1 | 0 | `d9fb9640ee2db394…` | `fa126c8174c44f24…` |
 | 2026-11-28 it.serie_a:2627:internaziona-genoa:20261128 | 1 | 0 | `15e72bec045a171f…` | `9ccaea9ec8c947cb…` |
 | 2026-11-28 fr.ligue_1:2627:lehavre-strasbourg:20261128 | 1 | 0 | `8b9fa3573ad13474…` | `d3ecc5ec0f87cd3e…` |
+| 2026-11-28 fr.ligue_1:2627:lemans-lille:20261128 | 1 | 0 | `93601951bf95670c…` | `f4a78d1b2f7f8baa…` |
