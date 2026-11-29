@@ -673,3 +673,4 @@ Verificar: `python -m qf.publish.hashchain verify`
 | 2026-11-29 | 53 | 0 | `b21bf93a372258b4…` | `ee420611ff7ea758…` |
 | 2026-11-29 tr.super_lig:2627:corumfk-kocaelispor:20261129 | 1 | 0 | `9a3dd2ff4b8b491c…` | `4fa45c07d5454215…` |
 | 2026-11-29 nl.eredivisie:2627:denhaag-utrecht:20261129 | 1 | 0 | `df08dff02779ba38…` | `cc7a72e7bd6ca8db…` |
+| 2026-11-29 it.serie_a:2627:udinese-fiorentina:20261129 | 1 | 0 | `50bc9ea5660edd6c…` | `e259b3c72f817ba5…` |
