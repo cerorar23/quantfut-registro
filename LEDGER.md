@@ -700,3 +700,4 @@ Verificar: `python -m qf.publish.hashchain verify`
 | 2026-11-29 es.laliga:2627:lacoruna-barcelona:20261129 | 1 | 0 | `4a0b85f8152549e6…` | `36880885dbc65e17…` |
 | 2026-11-29 es.laliga2:2627:mallorca-castellon:20261129 | 1 | 0 | `839ac0c049431d7b…` | `3e4cbe1df2531cb6…` |
 | 2026-11-29 nl.eredivisie:2627:zwolle-azalkmaar:20261129 | 1 | 0 | `8e68c2b052507f93…` | `f1cf8832dcd91581…` |
+| 2026-11-29 tr.super_lig:2627:fenerbahce-erzurumspor:20261129 | 1 | 0 | `f4fef0458e798788…` | `585da1f17b8c29cb…` |
