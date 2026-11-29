@@ -711,3 +711,4 @@ Verificar: `python -m qf.publish.hashchain verify`
 | 2026-11-29 pt.primeira:2627:gilvicente-estoril:20261129 | 1 | 0 | `905795c0033f50d5…` | `33d310692f93e516…` |
 | 2026-11-29 de.bundesliga:2627:dortmund-leverkusen:20261129 | 1 | 0 | `92335d6a7ac965c0…` | `b1674ffc71b4ac18…` |
 | 2026-11-29 it.serie_b:2627:arezzo-pisa:20261129 | 1 | 0 | `59b7604f3173a3c8…` | `4f0e018ba8c662d2…` |
+| 2026-11-29 nl.eredivisie:2627:nijmegen-twente:20261129 | 1 | 0 | `1d3262b593bb62fa…` | `e19b7a0531bf27ac…` |
