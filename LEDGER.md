@@ -691,3 +691,4 @@ Verificar: `python -m qf.publish.hashchain verify`
 | 2026-11-29 gb.premier_league:2627:fulham-bournemouth:20261129 | 1 | 0 | `9613d865bcf9200c…` | `15b1f582eb65bb87…` |
 | 2026-11-29 gb.premier_league:2627:brighton-newcastle:20261129 | 1 | 0 | `70dee7e77553c1e7…` | `4dbbf06d973f1624…` |
 | 2026-11-29 it.serie_b:2627:sudtirol-mantova:20261129 | 1 | 0 | `3a3313ee2eb9e389…` | `6ebc59a1b917d64b…` |
+| 2026-11-29 se.allsvenskan:2627:elfsborg-gais:20261129 | 1 | 0 | `dea401c4459fee5c…` | `9b0f2d28c16fbc3a…` |
