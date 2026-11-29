@@ -716,3 +716,4 @@ Verificar: `python -m qf.publish.hashchain verify`
 | 2026-11-29 br.serie_a:2627:flamengorj-coritiba:20261129 | 1 | 0 | `c1aa27dfe2ce73ff…` | `fbd36a4dff9ddc7f…` |
 | 2026-11-29 it.serie_a:2627:como-juventus:20261129 | 1 | 0 | `dd6672750bff90b5…` | `38872e7c605076ef…` |
 | 2026-11-29 fr.ligue_1:2627:lyon-monaco:20261129 | 1 | 0 | `e2ba0c8d933151f0…` | `a96595df3213ef15…` |
+| 2026-11-29 es.laliga:2627:sociedad-sevilla:20261129 | 1 | 0 | `3a27bbe2368fde7b…` | `b5bcfffc1f7092bc…` |
