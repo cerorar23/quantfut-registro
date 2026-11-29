@@ -683,3 +683,4 @@ Verificar: `python -m qf.publish.hashchain verify`
 | 2026-11-29 gb.premier_league:2627:sunderland-tottenham:20261129 | 1 | 0 | `5b6b379d53babe01…` | `8eab0726d782978f…` |
 | 2026-11-29 fr.ligue_1:2627:auxerre-marseille:20261129 | 1 | 0 | `b2aca72a1e05ca17…` | `a8dd5b568845b745…` |
 | 2026-11-29 it.serie_a:2627:sassuolo-napoli:20261129 | 1 | 0 | `1092cf6abe102f19…` | `4a1dbc73687f2e9a…` |
+| 2026-11-29 se.allsvenskan:2627:degerfors-orgryteis:20261129 | 1 | 0 | `57fc31f930635500…` | `e6f374764a1c510c…` |
