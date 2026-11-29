@@ -675,3 +675,4 @@ Verificar: `python -m qf.publish.hashchain verify`
 | 2026-11-29 nl.eredivisie:2627:denhaag-utrecht:20261129 | 1 | 0 | `df08dff02779ba38…` | `cc7a72e7bd6ca8db…` |
 | 2026-11-29 it.serie_a:2627:udinese-fiorentina:20261129 | 1 | 0 | `50bc9ea5660edd6c…` | `e259b3c72f817ba5…` |
 | 2026-11-29 gb.premier_league:2627:everton-liverpool:20261129 | 1 | 0 | `892cd840d41ed5fa…` | `a24fe4531eba330a…` |
+| 2026-11-29 es.laliga:2627:valencia-osasuna:20261129 | 1 | 0 | `95921873e6432f06…` | `77d7808102b26f8c…` |
