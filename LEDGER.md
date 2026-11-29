@@ -710,3 +710,4 @@ Verificar: `python -m qf.publish.hashchain verify`
 | 2026-11-29 es.laliga2:2627:cadiz-cordoba:20261129 | 1 | 0 | `84be6ad93f0ea97d…` | `4700fa5c1957f8e7…` |
 | 2026-11-29 pt.primeira:2627:gilvicente-estoril:20261129 | 1 | 0 | `905795c0033f50d5…` | `33d310692f93e516…` |
 | 2026-11-29 de.bundesliga:2627:dortmund-leverkusen:20261129 | 1 | 0 | `92335d6a7ac965c0…` | `b1674ffc71b4ac18…` |
+| 2026-11-29 it.serie_b:2627:arezzo-pisa:20261129 | 1 | 0 | `59b7604f3173a3c8…` | `4f0e018ba8c662d2…` |
