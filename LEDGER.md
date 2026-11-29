@@ -722,3 +722,4 @@ Verificar: `python -m qf.publish.hashchain verify`
 | 2026-11-29 pt.primeira:2627:porto-splisbon:20261129 | 1 | 0 | `b99d2f7c845e8227…` | `0a8e19e9d7a84e80…` |
 | 2026-11-29 br.serie_a:2627:internaciona-bragantino:20261129 | 1 | 0 | `b43ba6ed8e5400a5…` | `93128c2a6fc1a906…` |
 | 2026-11-29 br.serie_a:2627:mirassol-athleticopr:20261129 | 1 | 0 | `46a0c46d23fd4749…` | `293250b1e5524989…` |
+| 2026-11-29 br.serie_a:2627:vasco-atleticomg:20261129 | 1 | 0 | `332f9e344f6e94de…` | `8639a0180f830158…` |
