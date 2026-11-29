@@ -703,3 +703,4 @@ Verificar: `python -m qf.publish.hashchain verify`
 | 2026-11-29 tr.super_lig:2627:fenerbahce-erzurumspor:20261129 | 1 | 0 | `f4fef0458e798788…` | `585da1f17b8c29cb…` |
 | 2026-11-29 fr.ligue_1:2627:toulouse-rennes:20261129 | 1 | 0 | `49224f888216db7b…` | `8dbc93ce8397a220…` |
 | 2026-11-29 it.serie_b:2627:sampdoria-cremonese:20261129 | 1 | 0 | `214f0b9bb6ca3ff3…` | `dc2384830ed3738a…` |
+| 2026-11-29 gb.premier_league:2627:arsenal-manchesterc:20261129 | 1 | 0 | `9bd3be05baf127f0…` | `6224659517e9ca05…` |
