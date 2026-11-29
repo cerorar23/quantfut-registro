@@ -713,3 +713,4 @@ Verificar: `python -m qf.publish.hashchain verify`
 | 2026-11-29 it.serie_b:2627:arezzo-pisa:20261129 | 1 | 0 | `59b7604f3173a3c8…` | `4f0e018ba8c662d2…` |
 | 2026-11-29 nl.eredivisie:2627:nijmegen-twente:20261129 | 1 | 0 | `1d3262b593bb62fa…` | `e19b7a0531bf27ac…` |
 | 2026-11-29 br.serie_a:2627:vitoria-santos:20261129 | 1 | 0 | `d2ad52bc062b65ba…` | `c8246f74800cc81f…` |
+| 2026-11-29 br.serie_a:2627:flamengorj-coritiba:20261129 | 1 | 0 | `c1aa27dfe2ce73ff…` | `fbd36a4dff9ddc7f…` |
