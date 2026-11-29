@@ -669,3 +669,4 @@ Verificar: `python -m qf.publish.hashchain verify`
 | 2026-11-28 ar.primera:2627:velezsarsfi-independient:20261128 | 1 | 0 | `36c9d046bf8e3d26…` | `b6df5b7faf15ee87…` |
 | 2026-11-29 br.serie_a:2627:botafogorj-bahia:20261129 | 1 | 0 | `275aea91ce7249a9…` | `481c9c84a80d7240…` |
 | 2026-11-29 ar.primera:2627:instituto-riverplate:20261129 | 1 | 0 | `6e75c65268bd769d…` | `f6f84266bbbe4f36…` |
+| 2026-11-29 mx.liga_mx:2627:toluca-atlas:20261128 | 1 | 0 | `6aba2c71781dd0fe…` | `ac946751b0c34a96…` |
