@@ -686,3 +686,4 @@ Verificar: `python -m qf.publish.hashchain verify`
 | 2026-11-29 se.allsvenskan:2627:degerfors-orgryteis:20261129 | 1 | 0 | `57fc31f930635500…` | `e6f374764a1c510c…` |
 | 2026-11-29 se.allsvenskan:2627:djurgardens-hacken:20261129 | 1 | 0 | `e81264d31c740dba…` | `758b709b1b341668…` |
 | 2026-11-29 it.serie_b:2627:modena-padova:20261129 | 1 | 0 | `8c228f5106762ec2…` | `a1d73755b7cb0d64…` |
+| 2026-11-29 se.allsvenskan:2627:ifkgoteborg-sirius:20261129 | 1 | 0 | `2946098d221fbe9a…` | `75692116cd24175c…` |
