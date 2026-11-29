@@ -689,3 +689,4 @@ Verificar: `python -m qf.publish.hashchain verify`
 | 2026-11-29 se.allsvenskan:2627:ifkgoteborg-sirius:20261129 | 1 | 0 | `2946098d221fbe9a…` | `75692116cd24175c…` |
 | 2026-11-29 gb.premier_league:2627:crystalpala-hull:20261129 | 1 | 0 | `e4dd9eb7fd8de3e9…` | `89ef8216b0a43c76…` |
 | 2026-11-29 gb.premier_league:2627:fulham-bournemouth:20261129 | 1 | 0 | `9613d865bcf9200c…` | `15b1f582eb65bb87…` |
+| 2026-11-29 gb.premier_league:2627:brighton-newcastle:20261129 | 1 | 0 | `70dee7e77553c1e7…` | `4dbbf06d973f1624…` |
