@@ -707,3 +707,4 @@ Verificar: `python -m qf.publish.hashchain verify`
 | 2026-11-29 de.bundesliga:2627:hoffenheim-augsburg:20261129 | 1 | 0 | `3cf720cc381db3ab…` | `2be9fddcdbe5b9f9…` |
 | 2026-11-29 it.serie_a:2627:roma-monza:20261129 | 1 | 0 | `9ab7dc90628d8963…` | `4fb7272ef6b484bb…` |
 | 2026-11-29 es.laliga:2627:celta-villarreal:20261129 | 1 | 0 | `d757abcd8aef1ba4…` | `4db8970d13c77291…` |
+| 2026-11-29 es.laliga2:2627:cadiz-cordoba:20261129 | 1 | 0 | `84be6ad93f0ea97d…` | `4700fa5c1957f8e7…` |
