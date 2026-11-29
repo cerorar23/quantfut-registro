@@ -688,3 +688,4 @@ Verificar: `python -m qf.publish.hashchain verify`
 | 2026-11-29 it.serie_b:2627:modena-padova:20261129 | 1 | 0 | `8c228f5106762ec2…` | `a1d73755b7cb0d64…` |
 | 2026-11-29 se.allsvenskan:2627:ifkgoteborg-sirius:20261129 | 1 | 0 | `2946098d221fbe9a…` | `75692116cd24175c…` |
 | 2026-11-29 gb.premier_league:2627:crystalpala-hull:20261129 | 1 | 0 | `e4dd9eb7fd8de3e9…` | `89ef8216b0a43c76…` |
+| 2026-11-29 gb.premier_league:2627:fulham-bournemouth:20261129 | 1 | 0 | `9613d865bcf9200c…` | `15b1f582eb65bb87…` |
