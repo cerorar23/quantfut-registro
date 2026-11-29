@@ -671,3 +671,4 @@ Verificar: `python -m qf.publish.hashchain verify`
 | 2026-11-29 ar.primera:2627:instituto-riverplate:20261129 | 1 | 0 | `6e75c65268bd769d…` | `f6f84266bbbe4f36…` |
 | 2026-11-29 mx.liga_mx:2627:toluca-atlas:20261128 | 1 | 0 | `6aba2c71781dd0fe…` | `ac946751b0c34a96…` |
 | 2026-11-29 | 53 | 0 | `b21bf93a372258b4…` | `ee420611ff7ea758…` |
+| 2026-11-29 tr.super_lig:2627:corumfk-kocaelispor:20261129 | 1 | 0 | `9a3dd2ff4b8b491c…` | `4fa45c07d5454215…` |
