@@ -719,3 +719,4 @@ Verificar: `python -m qf.publish.hashchain verify`
 | 2026-11-29 es.laliga:2627:sociedad-sevilla:20261129 | 1 | 0 | `3a27bbe2368fde7b…` | `b5bcfffc1f7092bc…` |
 | 2026-11-29 ar.primera:2627:rosariocent-barracascen:20261128 | 1 | 0 | `cae91d9d64769d7c…` | `8b192ee801ce5e50…` |
 | 2026-11-29 es.laliga2:2627:almeria-spgijon:20261129 | 1 | 0 | `0f3227a43c7822a0…` | `447b707b83a775fc…` |
+| 2026-11-29 pt.primeira:2627:porto-splisbon:20261129 | 1 | 0 | `b99d2f7c845e8227…` | `0a8e19e9d7a84e80…` |
