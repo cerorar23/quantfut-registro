@@ -695,3 +695,4 @@ Verificar: `python -m qf.publish.hashchain verify`
 | 2026-11-29 se.allsvenskan:2627:vasterassk-hammarbyff:20261129 | 1 | 0 | `db38dfe30e694a9b…` | `da371a6c5d457d68…` |
 | 2026-11-29 se.allsvenskan:2627:kalmarff-aikstockhol:20261129 | 1 | 0 | `70a00de58fb52460…` | `488b1686803d6a6d…` |
 | 2026-11-29 se.allsvenskan:2627:halmstad-mjallbyaif:20261129 | 1 | 0 | `006c73801462e0fc…` | `0b6c0973906ecb18…` |
+| 2026-11-29 se.allsvenskan:2627:malmoff-brommapojkar:20261129 | 1 | 0 | `5c94b8ce351be6b0…` | `9e91d21e1b00e5a1…` |
