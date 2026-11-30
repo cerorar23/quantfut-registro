@@ -733,3 +733,4 @@ Verificar: `python -m qf.publish.hashchain verify`
 | 2026-11-30 es.laliga2:2627:oviedo-celtadevig:20261130 | 1 | 0 | `56c9ef4f87cb50e9…` | `e82157777519e4b2…` |
 | 2026-11-30 it.serie_b:2627:catanzaro-avellino:20261130 | 1 | 0 | `72968bbd8442ced9…` | `c45d618eb568a1e5…` |
 | 2026-11-30 it.serie_a:2627:cagliari-milan:20261130 | 1 | 0 | `fc61f4c4c1fb7600…` | `2b54e398c2aea2eb…` |
+| 2026-11-30 es.laliga:2627:espanol-getafe:20261130 | 1 | 0 | `16793fd1b2a76312…` | `a96e849da3a4a57f…` |
