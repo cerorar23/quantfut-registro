@@ -726,3 +726,4 @@ Verificar: `python -m qf.publish.hashchain verify`
 | 2026-11-29 ar.primera:2627:bocajuniors-gimnasialp:20261129 | 1 | 0 | `9a6774792647e7a5…` | `f074c8fe4fa49735…` |
 | 2026-11-30 389c42ec-28fa-4550-a1d9-07f13f996ad2 | 0 | 1 | `e19c189c9bb6e936…` | `93bb1fe1e2d1b604…` |
 | 2026-11-30 | 9 | 0 | `72114570a3e8ff10…` | `f6f9b1b5d42aef9e…` |
+| 2026-11-30 tr.super_lig:2627:goztepe-trabzonspor:20261130 | 1 | 0 | `1a75f9262aee1c1e…` | `6fb026d2a72f92df…` |
