@@ -727,3 +727,4 @@ Verificar: `python -m qf.publish.hashchain verify`
 | 2026-11-30 389c42ec-28fa-4550-a1d9-07f13f996ad2 | 0 | 1 | `e19c189c9bb6e936…` | `93bb1fe1e2d1b604…` |
 | 2026-11-30 | 9 | 0 | `72114570a3e8ff10…` | `f6f9b1b5d42aef9e…` |
 | 2026-11-30 tr.super_lig:2627:goztepe-trabzonspor:20261130 | 1 | 0 | `1a75f9262aee1c1e…` | `6fb026d2a72f92df…` |
+| 2026-11-30 66db1de1-f840-4da3-ba1f-f25b55b5bb5b | 0 | 1 | `97d3a3da45612e8a…` | `df4fd1cab1339a7f…` |
