@@ -735,3 +735,4 @@ Verificar: `python -m qf.publish.hashchain verify`
 | 2026-11-30 it.serie_a:2627:cagliari-milan:20261130 | 1 | 0 | `fc61f4c4c1fb7600…` | `2b54e398c2aea2eb…` |
 | 2026-11-30 es.laliga:2627:espanol-getafe:20261130 | 1 | 0 | `16793fd1b2a76312…` | `a96e849da3a4a57f…` |
 | 2026-11-30 pt.primeira:2627:benfica-famalicao:20261130 | 1 | 0 | `576952090c1e8494…` | `f204ecebbf91aa28…` |
+| 2026-11-30 pt.primeira:2627:casapia-spbraga:20261130 | 1 | 0 | `ab5c69a71dba8c34…` | `1e9a1add0b93eef9…` |
