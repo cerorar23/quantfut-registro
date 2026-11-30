@@ -730,3 +730,4 @@ Verificar: `python -m qf.publish.hashchain verify`
 | 2026-11-30 66db1de1-f840-4da3-ba1f-f25b55b5bb5b | 0 | 1 | `97d3a3da45612e8a…` | `df4fd1cab1339a7f…` |
 | 2026-11-30 it.serie_a:2627:lecce-atalanta:20261130 | 1 | 0 | `45cca812bc02ab56…` | `52b8b834b2938e5b…` |
 | 2026-11-30 tr.super_lig:2627:besiktas-galatasaray:20261130 | 1 | 0 | `f028c7a0417b350f…` | `16efbdf7611449af…` |
+| 2026-11-30 es.laliga2:2627:oviedo-celtadevig:20261130 | 1 | 0 | `56c9ef4f87cb50e9…` | `e82157777519e4b2…` |
