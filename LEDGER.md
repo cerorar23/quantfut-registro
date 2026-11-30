@@ -724,3 +724,4 @@ Verificar: `python -m qf.publish.hashchain verify`
 | 2026-11-29 br.serie_a:2627:mirassol-athleticopr:20261129 | 1 | 0 | `46a0c46d23fd4749…` | `293250b1e5524989…` |
 | 2026-11-29 br.serie_a:2627:vasco-atleticomg:20261129 | 1 | 0 | `332f9e344f6e94de…` | `8639a0180f830158…` |
 | 2026-11-29 ar.primera:2627:bocajuniors-gimnasialp:20261129 | 1 | 0 | `9a6774792647e7a5…` | `f074c8fe4fa49735…` |
+| 2026-11-30 389c42ec-28fa-4550-a1d9-07f13f996ad2 | 0 | 1 | `e19c189c9bb6e936…` | `93bb1fe1e2d1b604…` |
