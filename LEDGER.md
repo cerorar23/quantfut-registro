@@ -732,3 +732,4 @@ Verificar: `python -m qf.publish.hashchain verify`
 | 2026-11-30 tr.super_lig:2627:besiktas-galatasaray:20261130 | 1 | 0 | `f028c7a0417b350f…` | `16efbdf7611449af…` |
 | 2026-11-30 es.laliga2:2627:oviedo-celtadevig:20261130 | 1 | 0 | `56c9ef4f87cb50e9…` | `e82157777519e4b2…` |
 | 2026-11-30 it.serie_b:2627:catanzaro-avellino:20261130 | 1 | 0 | `72968bbd8442ced9…` | `c45d618eb568a1e5…` |
+| 2026-11-30 it.serie_a:2627:cagliari-milan:20261130 | 1 | 0 | `fc61f4c4c1fb7600…` | `2b54e398c2aea2eb…` |
