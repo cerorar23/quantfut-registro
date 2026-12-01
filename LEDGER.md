@@ -738,3 +738,4 @@ Verificar: `python -m qf.publish.hashchain verify`
 | 2026-11-30 pt.primeira:2627:casapia-spbraga:20261130 | 1 | 0 | `ab5c69a71dba8c34…` | `1e9a1add0b93eef9…` |
 | 2026-12-01 | 1 | 0 | `536a1c8ef7374842…` | `fbcebdb24473c981…` |
 | 2026-12-01 0277b186-556d-438e-a345-ea0ed1a541ce | 0 | 1 | `df34b507b285da94…` | `d3247bf0dc88efbb…` |
+| 2026-12-01 gb.premier_league:2627:ipswich-coventry:20261201 | 1 | 0 | `c2d7dae09e91d7c8…` | `a8e7db51a85c1012…` |
