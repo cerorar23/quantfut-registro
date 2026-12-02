@@ -740,3 +740,4 @@ Verificar: `python -m qf.publish.hashchain verify`
 | 2026-12-01 0277b186-556d-438e-a345-ea0ed1a541ce | 0 | 1 | `df34b507b285da94…` | `d3247bf0dc88efbb…` |
 | 2026-12-01 gb.premier_league:2627:ipswich-coventry:20261201 | 1 | 0 | `c2d7dae09e91d7c8…` | `a8e7db51a85c1012…` |
 | 2026-12-01 32ca24be-5139-4c2b-9f3e-cb22a61263c5 | 0 | 1 | `741feb000f5a1dac…` | `921f2606e519c9ba…` |
+| 2026-12-02 eae731f8-5004-4ccb-8f0a-1b700b7f56ac | 0 | 1 | `e580e17cf5d31562…` | `12423d1befc0adf1…` |
