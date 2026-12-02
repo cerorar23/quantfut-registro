@@ -746,3 +746,4 @@ Verificar: `python -m qf.publish.hashchain verify`
 | 2026-12-02 1ff60bff-ea34-45b9-ae9b-9a7616d3aea1 | 0 | 1 | `ae7d460577be44b1…` | `98ed66f522dc92b2…` |
 | 2026-12-02 es.laliga:2627:sociedad-realmadrid:20261202 | 1 | 0 | `54d6dc13b0894e2a…` | `79af98338dd927ce…` |
 | 2026-12-02 gb.premier_league:2627:manchesterc-leeds:20261202 | 1 | 0 | `76146d7cbc60107e…` | `0816cdd2d9f997d9…` |
+| 2026-12-02 gb.premier_league:2627:crystalpala-chelsea:20261202 | 1 | 0 | `04e4a5f0ed26d6ff…` | `c63df4986bc81117…` |
