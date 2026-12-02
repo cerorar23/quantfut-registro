@@ -752,3 +752,4 @@ Verificar: `python -m qf.publish.hashchain verify`
 | 2026-12-02 gb.premier_league:2627:brentford-arsenal:20261202 | 1 | 0 | `93cd36afce8740c5…` | `307dfcf7ec6aaf0f…` |
 | 2026-12-02 gb.premier_league:2627:newcastle-manchesteru:20261202 | 1 | 0 | `04ab82aec1ed4fa0…` | `087ba5bc50863aaf…` |
 | 2026-12-02 gb.premier_league:2627:brighton-bournemouth:20261202 | 1 | 0 | `d2b665773cfa27ae…` | `bdc67f05165ab72b…` |
+| 2026-12-02 gb.premier_league:2627:everton-astonvilla:20261202 | 1 | 0 | `df5e7605f04d5820…` | `d1966786266d456e…` |
