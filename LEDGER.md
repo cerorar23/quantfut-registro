@@ -761,3 +761,4 @@ Verificar: `python -m qf.publish.hashchain verify`
 | 2026-12-03 br.serie_a:2627:flamengorj-chapecoense:20261203 | 1 | 0 | `4a1a50f9611df1a1…` | `2640dd240a63668a…` |
 | 2026-12-03 br.serie_a:2627:bahia-atleticomg:20261203 | 1 | 0 | `4c7063a7881b903b…` | `a58f5b5d6211baa3…` |
 | 2026-12-03 br.serie_a:2627:remo-corinthians:20261203 | 1 | 0 | `56385bd018ba572f…` | `55c75181c56cc959…` |
+| 2026-12-03 br.serie_a:2627:cruzeiro-internaciona:20261203 | 1 | 0 | `b5763e114ae6c2df…` | `55bac1c091d5e307…` |
