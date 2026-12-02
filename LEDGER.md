@@ -759,3 +759,4 @@ Verificar: `python -m qf.publish.hashchain verify`
 | 2026-12-03 br.serie_a:2627:bragantino-fluminense:20261203 | 1 | 0 | `9e5a74132587f6dc…` | `939a8614bd5a1209…` |
 | 2026-12-03 br.serie_a:2627:vasco-vitoria:20261203 | 1 | 0 | `69e22eabe3fde4a5…` | `756c547eaff55363…` |
 | 2026-12-03 br.serie_a:2627:flamengorj-chapecoense:20261203 | 1 | 0 | `4a1a50f9611df1a1…` | `2640dd240a63668a…` |
+| 2026-12-03 br.serie_a:2627:bahia-atleticomg:20261203 | 1 | 0 | `4c7063a7881b903b…` | `a58f5b5d6211baa3…` |
