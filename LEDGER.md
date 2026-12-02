@@ -756,3 +756,4 @@ Verificar: `python -m qf.publish.hashchain verify`
 | 2026-12-02 es.laliga:2627:barcelona-athmadrid:20261202 | 1 | 0 | `52eb7b6a290cc6d4…` | `4b8c8375f89aa8fb…` |
 | 2026-12-02 1c28108b-d7ce-4dba-914c-411e608ded61 | 0 | 1 | `75591368b2e26555…` | `9ba651660b87be6d…` |
 | 2026-12-03 us.mls:2627:newengland-philadelphia:20261203 | 1 | 0 | `3694c7625da91142…` | `675139c29593c37e…` |
+| 2026-12-03 br.serie_a:2627:bragantino-fluminense:20261203 | 1 | 0 | `9e5a74132587f6dc…` | `939a8614bd5a1209…` |
