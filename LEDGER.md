@@ -744,3 +744,4 @@ Verificar: `python -m qf.publish.hashchain verify`
 | 2026-12-02 | 20 | 0 | `8f9cb8186875059e…` | `57673b5a10e7dcb2…` |
 | 2026-12-02 ffe68cf2-ac28-483e-a2b1-6cc82b8e9651 | 0 | 1 | `376c594729cf1a94…` | `2459bac9bcb3060a…` |
 | 2026-12-02 1ff60bff-ea34-45b9-ae9b-9a7616d3aea1 | 0 | 1 | `ae7d460577be44b1…` | `98ed66f522dc92b2…` |
+| 2026-12-02 es.laliga:2627:sociedad-realmadrid:20261202 | 1 | 0 | `54d6dc13b0894e2a…` | `79af98338dd927ce…` |
