@@ -749,3 +749,4 @@ Verificar: `python -m qf.publish.hashchain verify`
 | 2026-12-02 gb.premier_league:2627:crystalpala-chelsea:20261202 | 1 | 0 | `04e4a5f0ed26d6ff…` | `c63df4986bc81117…` |
 | 2026-12-02 gb.premier_league:2627:nottmfores-hull:20261202 | 1 | 0 | `2d852885d8be4240…` | `4c8d7bcb8eadbaad…` |
 | 2026-12-02 gb.premier_league:2627:sunderland-liverpool:20261202 | 1 | 0 | `250dad5987e8871d…` | `93d623c91fcab791…` |
+| 2026-12-02 gb.premier_league:2627:brentford-arsenal:20261202 | 1 | 0 | `93cd36afce8740c5…` | `307dfcf7ec6aaf0f…` |
