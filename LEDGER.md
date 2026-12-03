@@ -768,3 +768,4 @@ Verificar: `python -m qf.publish.hashchain verify`
 | 2026-12-03 | 1 | 0 | `2ba6cd928c0adc28…` | `95f138a03256d452…` |
 | 2026-12-03 badff80e-290f-40ff-8249-354a3ec8276f | 0 | 1 | `8a4c7cd14d29560d…` | `5e59c92466917f1d…` |
 | 2026-12-03 f3d9a820-0c5e-4f4e-8c84-89a4c59e8562 | 0 | 1 | `16fe88afbddfba4c…` | `c2509ae3f78e1e42…` |
+| 2026-12-03 b6fc9a7c-e0a7-4127-9ad3-8d94d825d88c | 0 | 1 | `0304d756e8ef3fef…` | `37986b31d3dd7ad0…` |
