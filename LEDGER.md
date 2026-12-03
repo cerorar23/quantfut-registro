@@ -765,3 +765,4 @@ Verificar: `python -m qf.publish.hashchain verify`
 | 2026-12-03 br.serie_a:2627:santos-botafogorj:20261203 | 1 | 0 | `60d404cd61da487b…` | `60fafdb6ced15779…` |
 | 2026-12-03 br.serie_a:2627:palmeiras-coritiba:20261203 | 1 | 0 | `4be1f46b8b6f735a…` | `1cb15ffc8b3dd934…` |
 | 2026-12-03 br.serie_a:2627:athleticopr-saopaulo:20261203 | 1 | 0 | `f2e4697bc890ef37…` | `b7ce6dd0c7842772…` |
+| 2026-12-03 | 1 | 0 | `2ba6cd928c0adc28…` | `95f138a03256d452…` |
