@@ -779,3 +779,4 @@ Verificar: `python -m qf.publish.hashchain verify`
 | 2026-12-04 de.bundesliga:2627:paderborn-bayernmunic:20261204 | 1 | 0 | `4cb1a7ca469948b5…` | `616813865f6cfc86…` |
 | 2026-12-04 fr.ligue_1:2627:toulouse-parissg:20261204 | 1 | 0 | `bcfa531dda997603…` | `37ee6df698650e49…` |
 | 2026-12-04 it.serie_a:2627:bologna-roma:20261204 | 1 | 0 | `9581da2a1a46bf14…` | `1c32460443a3733f…` |
+| 2026-12-04 es.laliga:2627:alaves-espanol:20261204 | 1 | 0 | `bdd5d4bc355ba2f2…` | `f7b5fc3c2fbcc072…` |
