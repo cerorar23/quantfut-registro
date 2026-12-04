@@ -773,3 +773,4 @@ Verificar: `python -m qf.publish.hashchain verify`
 | 2026-12-03 gb.premier_league:2627:tottenham-fulham:20261203 | 1 | 0 | `2db4f086f6c9662e…` | `c037a1c5b4e989b8…` |
 | 2026-12-04 | 8 | 0 | `1b218a2d62551d6d…` | `8b00ac0b6a8d3daa…` |
 | 2026-12-04 e0b58f82-a25b-4b4f-a709-4d97a07fa537 | 0 | 1 | `a03d111589b074ce…` | `87fb631aca336f33…` |
+| 2026-12-04 tr.super_lig:2627:galatasaray-rizespor:20261204 | 1 | 0 | `ab39ae6be3dec2d5…` | `2428eca867b9338e…` |
