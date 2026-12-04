@@ -772,3 +772,4 @@ Verificar: `python -m qf.publish.hashchain verify`
 | 2026-12-03 6d7c6935-a60b-40ea-99ff-4aecf2d94ad9 | 0 | 1 | `971b49d212845a7b…` | `69025506f0528db9…` |
 | 2026-12-03 gb.premier_league:2627:tottenham-fulham:20261203 | 1 | 0 | `2db4f086f6c9662e…` | `c037a1c5b4e989b8…` |
 | 2026-12-04 | 8 | 0 | `1b218a2d62551d6d…` | `8b00ac0b6a8d3daa…` |
+| 2026-12-04 e0b58f82-a25b-4b4f-a709-4d97a07fa537 | 0 | 1 | `a03d111589b074ce…` | `87fb631aca336f33…` |
