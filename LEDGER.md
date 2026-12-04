@@ -777,3 +777,4 @@ Verificar: `python -m qf.publish.hashchain verify`
 | 2026-12-04 nl.eredivisie:2627:telstar-groningen:20261204 | 1 | 0 | `21574b71b5ae8eaf…` | `b7249f12bf2079e6…` |
 | 2026-12-04 it.serie_b:2627:pisa-sampdoria:20261204 | 1 | 0 | `adf0eb4ce1528671…` | `e3cded1e29c412e9…` |
 | 2026-12-04 de.bundesliga:2627:paderborn-bayernmunic:20261204 | 1 | 0 | `4cb1a7ca469948b5…` | `616813865f6cfc86…` |
+| 2026-12-04 fr.ligue_1:2627:toulouse-parissg:20261204 | 1 | 0 | `bcfa531dda997603…` | `37ee6df698650e49…` |
