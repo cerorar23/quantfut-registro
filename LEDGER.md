@@ -781,3 +781,4 @@ Verificar: `python -m qf.publish.hashchain verify`
 | 2026-12-04 it.serie_a:2627:bologna-roma:20261204 | 1 | 0 | `9581da2a1a46bf14…` | `1c32460443a3733f…` |
 | 2026-12-04 es.laliga:2627:alaves-espanol:20261204 | 1 | 0 | `bdd5d4bc355ba2f2…` | `f7b5fc3c2fbcc072…` |
 | 2026-12-04 pt.primeira:2627:splisbon-maritimo:20261204 | 1 | 0 | `1edb4b4acee8d12f…` | `a8c2b64044436082…` |
+| 2026-12-04 fc8f21f0-9722-4d4e-9103-ee46f8f60e53 | 0 | 1 | `22ff3d40598b2c80…` | `04d794dc1f291f03…` |
