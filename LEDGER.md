@@ -774,3 +774,4 @@ Verificar: `python -m qf.publish.hashchain verify`
 | 2026-12-04 | 8 | 0 | `1b218a2d62551d6d…` | `8b00ac0b6a8d3daa…` |
 | 2026-12-04 e0b58f82-a25b-4b4f-a709-4d97a07fa537 | 0 | 1 | `a03d111589b074ce…` | `87fb631aca336f33…` |
 | 2026-12-04 tr.super_lig:2627:galatasaray-rizespor:20261204 | 1 | 0 | `ab39ae6be3dec2d5…` | `2428eca867b9338e…` |
+| 2026-12-04 nl.eredivisie:2627:telstar-groningen:20261204 | 1 | 0 | `21574b71b5ae8eaf…` | `b7249f12bf2079e6…` |
