@@ -798,3 +798,4 @@ Verificar: `python -m qf.publish.hashchain verify`
 | 2026-12-05 de.bundesliga:2627:augsburg-koln:20261205 | 1 | 0 | `704a575f68c0c3dd…` | `bc96c4773945aa44…` |
 | 2026-12-05 de.bundesliga:2627:rbleipzig-mainz:20261205 | 1 | 0 | `d879f155fac9a4df…` | `f4d0dd2add4095a4…` |
 | 2026-12-05 gb.premier_league:2627:astonvilla-crystalpala:20261205 | 1 | 0 | `4d8c574c7c87726f…` | `5cb0939f482914b3…` |
+| 2026-12-05 gb.premier_league:2627:leeds-ipswich:20261205 | 1 | 0 | `e7afbca0a9a31ca8…` | `71ddd9aee8e75e68…` |
