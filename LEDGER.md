@@ -809,3 +809,4 @@ Verificar: `python -m qf.publish.hashchain verify`
 | 2026-12-05 tr.super_lig:2627:basaksehir-fenerbahce:20261205 | 1 | 0 | `bdac4766f94b6289…` | `5e1856ef26fcac75…` |
 | 2026-12-05 fr.ligue_1:2627:lille-auxerre:20261205 | 1 | 0 | `242767f2174880bd…` | `4ee30b4b71dc9002…` |
 | 2026-12-05 it.serie_b:2627:padova-vicenzavirt:20261205 | 1 | 0 | `1574ca1ccc0dbaa8…` | `1c999ae660d3da53…` |
+| 2026-12-05 it.serie_a:2627:frosinone-internaziona:20261205 | 1 | 0 | `6d98b4ee5f4b20a7…` | `835ec1337e2da11c…` |
