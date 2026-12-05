@@ -793,3 +793,4 @@ Verificar: `python -m qf.publish.hashchain verify`
 | 2026-12-05 it.serie_b:2627:cesena-carrarese:20261205 | 1 | 0 | `1a6aa54732bf554b…` | `fd6b09d5aa8893ee…` |
 | 2026-12-05 it.serie_a:2627:monza-como:20261205 | 1 | 0 | `714b43552de2a383…` | `2c47b87b2f38e3ba…` |
 | 2026-12-05 de.bundesliga:2627:unionberlin-hamburg:20261205 | 1 | 0 | `e3492d5d5d38b515…` | `d186050057e29aec…` |
+| 2026-12-05 de.bundesliga:2627:leverkusen-mgladbach:20261205 | 1 | 0 | `e3595164cca43f9b…` | `c7150f0f7d1a1a4d…` |
