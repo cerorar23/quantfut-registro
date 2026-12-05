@@ -822,3 +822,4 @@ Verificar: `python -m qf.publish.hashchain verify`
 | 2026-12-05 fr.ligue_1:2627:paris-lemans:20261205 | 1 | 0 | `fa6fde186e7819c0…` | `c0e0f5847549b24a…` |
 | 2026-12-05 fr.ligue_1:2627:strasbourg-lorient:20261205 | 1 | 0 | `a09c3a9be3a775e7…` | `c3ac2f4a02bf2248…` |
 | 2026-12-05 fr.ligue_1:2627:monaco-angers:20261205 | 1 | 0 | `52858fcf85e86053…` | `8604e61274c8d77b…` |
+| 2026-12-05 fr.ligue_1:2627:lens-lehavre:20261205 | 1 | 0 | `178b1d80a903f136…` | `04634621b81032e3…` |
