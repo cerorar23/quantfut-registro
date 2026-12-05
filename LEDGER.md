@@ -785,3 +785,4 @@ Verificar: `python -m qf.publish.hashchain verify`
 | 2026-12-05 | 45 | 0 | `4b8f286c482ed47d…` | `b2317df86c916284…` |
 | 2026-12-05 tr.super_lig:2627:konyaspor-gaziantepfk:20261205 | 1 | 0 | `5c6763850cbf7c25…` | `617d18426b7e3a2a…` |
 | 2026-12-05 gb.premier_league:2627:chelsea-liverpool:20261205 | 1 | 0 | `f74783d371ce7a55…` | `f9e44012fa14823d…` |
+| 2026-12-05 es.laliga:2627:racingsanta-lacoruna:20261205 | 1 | 0 | `1072003108ec7510…` | `75574f9e253190bb…` |
