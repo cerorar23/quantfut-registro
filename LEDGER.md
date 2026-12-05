@@ -828,3 +828,4 @@ Verificar: `python -m qf.publish.hashchain verify`
 | 2026-12-05 gb.premier_league:2627:brentford-manchesterc:20261205 | 1 | 0 | `1e8e4717eaa20fc2…` | `4b9ef3d1fb7427c8…` |
 | 2026-12-05 es.laliga2:2627:tenerife-eldense:20261205 | 1 | 0 | `80b384491b0d70c7…` | `fcc5e46256ab78a0…` |
 | 2026-12-05 pt.primeira:2627:spbraga-arouca:20261205 | 1 | 0 | `d4c46802f69ed91e…` | `0ece8188e9ef560d…` |
+| 2026-12-05 c57e6eac-d669-4c66-89b0-c5581df355fe | 0 | 1 | `1d1756254b23a163…` | `e604c680d4d84af4…` |
