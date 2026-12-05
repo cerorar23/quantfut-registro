@@ -819,3 +819,4 @@ Verificar: `python -m qf.publish.hashchain verify`
 | 2026-12-05 it.serie_b:2627:juvestabia-benevento:20261205 | 1 | 0 | `2e3723c02062ff4d…` | `a7ac9a4fcd17d91f…` |
 | 2026-12-05 nl.eredivisie:2627:azalkmaar-psveindhove:20261205 | 1 | 0 | `4b1be8c969aaa10c…` | `7bb4b36557914b32…` |
 | 2026-12-05 it.serie_a:2627:napoli-lecce:20261205 | 1 | 0 | `efd163925b674b91…` | `4aa76665175769b8…` |
+| 2026-12-05 fr.ligue_1:2627:paris-lemans:20261205 | 1 | 0 | `fa6fde186e7819c0…` | `c0e0f5847549b24a…` |
