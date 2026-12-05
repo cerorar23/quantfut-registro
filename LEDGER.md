@@ -812,3 +812,4 @@ Verificar: `python -m qf.publish.hashchain verify`
 | 2026-12-05 it.serie_a:2627:frosinone-internaziona:20261205 | 1 | 0 | `6d98b4ee5f4b20a7…` | `835ec1337e2da11c…` |
 | 2026-12-05 es.laliga:2627:villarreal-sociedad:20261205 | 1 | 0 | `e8ca82bfb62e130d…` | `2be020d44acf3ad8…` |
 | 2026-12-05 de.bundesliga:2627:einfrankfur-werderbreme:20261205 | 1 | 0 | `85148f8a7c13386d…` | `4caa456cc53cabb1…` |
+| 2026-12-05 gb.premier_league:2627:nottmfores-brighton:20261205 | 1 | 0 | `d09177572bb2eb57…` | `7427bcf392917869…` |
