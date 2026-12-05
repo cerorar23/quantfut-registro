@@ -816,3 +816,4 @@ Verificar: `python -m qf.publish.hashchain verify`
 | 2026-12-05 es.laliga2:2627:andorra-oviedo:20261205 | 1 | 0 | `37d0853925a3e9b4…` | `ea3ed036efe46fcc…` |
 | 2026-12-05 nl.eredivisie:2627:spartarotte-nijmegen:20261205 | 1 | 0 | `4e25ca29f2bd2231…` | `9e1520259f4e5c16…` |
 | 2026-12-05 pt.primeira:2627:santaclara-porto:20261205 | 1 | 0 | `420f74a3b2119e91…` | `3ef09a03e37e4409…` |
+| 2026-12-05 it.serie_b:2627:juvestabia-benevento:20261205 | 1 | 0 | `2e3723c02062ff4d…` | `a7ac9a4fcd17d91f…` |
