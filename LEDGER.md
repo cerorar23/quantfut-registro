@@ -806,3 +806,4 @@ Verificar: `python -m qf.publish.hashchain verify`
 | 2026-12-05 nl.eredivisie:2627:willemii-feyenoord:20261205 | 1 | 0 | `c6c96aee6df4d6eb…` | `fe33ca109b7501a7…` |
 | 2026-12-05 bb2f1d77-ff89-46b0-813d-43236c7233af | 0 | 1 | `72b0d15b9ff7d09a…` | `75cd1209a9623eb7…` |
 | 2026-12-05 pt.primeira:2627:nacional-benfica:20261205 | 1 | 0 | `c8df083a6fe98b1f…` | `e2b60b3f68521b07…` |
+| 2026-12-05 tr.super_lig:2627:basaksehir-fenerbahce:20261205 | 1 | 0 | `bdac4766f94b6289…` | `5e1856ef26fcac75…` |
