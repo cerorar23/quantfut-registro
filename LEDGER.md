@@ -826,3 +826,4 @@ Verificar: `python -m qf.publish.hashchain verify`
 | 2026-12-05 es.laliga:2627:barcelona-celta:20261205 | 1 | 0 | `5a7e8b5ba478aa56…` | `c53469ba3c767458…` |
 | 2026-12-05 nl.eredivisie:2627:forsittard-zwolle:20261205 | 1 | 0 | `c18d6880611e9f67…` | `f8bd4e6d682d26ae…` |
 | 2026-12-05 gb.premier_league:2627:brentford-manchesterc:20261205 | 1 | 0 | `1e8e4717eaa20fc2…` | `4b9ef3d1fb7427c8…` |
+| 2026-12-05 es.laliga2:2627:tenerife-eldense:20261205 | 1 | 0 | `80b384491b0d70c7…` | `fcc5e46256ab78a0…` |
