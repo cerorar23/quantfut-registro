@@ -796,3 +796,4 @@ Verificar: `python -m qf.publish.hashchain verify`
 | 2026-12-05 de.bundesliga:2627:leverkusen-mgladbach:20261205 | 1 | 0 | `e3595164cca43f9b…` | `c7150f0f7d1a1a4d…` |
 | 2026-12-05 de.bundesliga:2627:freiburg-hoffenheim:20261205 | 1 | 0 | `4d8a33b6931eed30…` | `cb84e92f909c807c…` |
 | 2026-12-05 de.bundesliga:2627:augsburg-koln:20261205 | 1 | 0 | `704a575f68c0c3dd…` | `bc96c4773945aa44…` |
+| 2026-12-05 de.bundesliga:2627:rbleipzig-mainz:20261205 | 1 | 0 | `d879f155fac9a4df…` | `f4d0dd2add4095a4…` |
