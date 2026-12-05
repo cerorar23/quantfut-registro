@@ -808,3 +808,4 @@ Verificar: `python -m qf.publish.hashchain verify`
 | 2026-12-05 pt.primeira:2627:nacional-benfica:20261205 | 1 | 0 | `c8df083a6fe98b1f…` | `e2b60b3f68521b07…` |
 | 2026-12-05 tr.super_lig:2627:basaksehir-fenerbahce:20261205 | 1 | 0 | `bdac4766f94b6289…` | `5e1856ef26fcac75…` |
 | 2026-12-05 fr.ligue_1:2627:lille-auxerre:20261205 | 1 | 0 | `242767f2174880bd…` | `4ee30b4b71dc9002…` |
+| 2026-12-05 it.serie_b:2627:padova-vicenzavirt:20261205 | 1 | 0 | `1574ca1ccc0dbaa8…` | `1c999ae660d3da53…` |
