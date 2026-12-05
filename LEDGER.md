@@ -800,3 +800,4 @@ Verificar: `python -m qf.publish.hashchain verify`
 | 2026-12-05 gb.premier_league:2627:astonvilla-crystalpala:20261205 | 1 | 0 | `4d8c574c7c87726f…` | `5cb0939f482914b3…` |
 | 2026-12-05 gb.premier_league:2627:leeds-ipswich:20261205 | 1 | 0 | `e7afbca0a9a31ca8…` | `71ddd9aee8e75e68…` |
 | 2026-12-05 gb.premier_league:2627:manchesteru-coventry:20261205 | 1 | 0 | `bc7c3810fc771c97…` | `3449cac7b563c261…` |
+| 2026-12-05 gb.premier_league:2627:hull-bournemouth:20261205 | 1 | 0 | `dd74c49c33279063…` | `9fb03d0ce8144bb5…` |
