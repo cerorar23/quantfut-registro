@@ -783,3 +783,4 @@ Verificar: `python -m qf.publish.hashchain verify`
 | 2026-12-04 pt.primeira:2627:splisbon-maritimo:20261204 | 1 | 0 | `1edb4b4acee8d12f…` | `a8c2b64044436082…` |
 | 2026-12-04 fc8f21f0-9722-4d4e-9103-ee46f8f60e53 | 0 | 1 | `22ff3d40598b2c80…` | `04d794dc1f291f03…` |
 | 2026-12-05 | 45 | 0 | `4b8f286c482ed47d…` | `b2317df86c916284…` |
+| 2026-12-05 tr.super_lig:2627:konyaspor-gaziantepfk:20261205 | 1 | 0 | `5c6763850cbf7c25…` | `617d18426b7e3a2a…` |
