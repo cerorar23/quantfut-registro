@@ -791,3 +791,4 @@ Verificar: `python -m qf.publish.hashchain verify`
 | 2026-12-05 it.serie_b:2627:mantova-ascoli:20261205 | 1 | 0 | `7fd399eac7a42dca…` | `5202099ebba764ae…` |
 | 2026-12-05 it.serie_b:2627:modena-arezzo:20261205 | 1 | 0 | `24ae19065c66d7c1…` | `0748ff412ce49221…` |
 | 2026-12-05 it.serie_b:2627:cesena-carrarese:20261205 | 1 | 0 | `1a6aa54732bf554b…` | `fd6b09d5aa8893ee…` |
+| 2026-12-05 it.serie_a:2627:monza-como:20261205 | 1 | 0 | `714b43552de2a383…` | `2c47b87b2f38e3ba…` |
