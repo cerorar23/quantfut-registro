@@ -789,3 +789,4 @@ Verificar: `python -m qf.publish.hashchain verify`
 | 2026-12-05 tr.super_lig:2627:amed-alanyaspor:20261205 | 1 | 0 | `d708d01a7ceb47d9…` | `6d81890e6b1ee28b…` |
 | 2026-12-05 es.laliga2:2627:realsocieda-leganes:20261205 | 1 | 0 | `3cbd49e167d0862e…` | `e3baaf20fe099c0e…` |
 | 2026-12-05 it.serie_b:2627:mantova-ascoli:20261205 | 1 | 0 | `7fd399eac7a42dca…` | `5202099ebba764ae…` |
+| 2026-12-05 it.serie_b:2627:modena-arezzo:20261205 | 1 | 0 | `24ae19065c66d7c1…` | `0748ff412ce49221…` |
