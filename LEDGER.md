@@ -802,3 +802,4 @@ Verificar: `python -m qf.publish.hashchain verify`
 | 2026-12-05 gb.premier_league:2627:manchesteru-coventry:20261205 | 1 | 0 | `bc7c3810fc771c97…` | `3449cac7b563c261…` |
 | 2026-12-05 gb.premier_league:2627:hull-bournemouth:20261205 | 1 | 0 | `dd74c49c33279063…` | `9fb03d0ce8144bb5…` |
 | 2026-12-05 es.laliga:2627:vallecano-levante:20261205 | 1 | 0 | `5ae44739c40277d8…` | `a6ffb6781357b2e6…` |
+| 2026-12-05 es.laliga2:2627:sabadell-eibar:20261205 | 1 | 0 | `9abc7bfbfc1aeab6…` | `3a2b41df4ac3c71b…` |
