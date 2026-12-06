@@ -859,3 +859,4 @@ Verificar: `python -m qf.publish.hashchain verify`
 | 2026-12-06 de.bundesliga:2627:elversberg-stuttgart:20261206 | 1 | 0 | `3229af8d256f4e49…` | `cc0372048815b233…` |
 | 2026-12-06 gb.premier_league:2627:tottenham-arsenal:20261206 | 1 | 0 | `4f6fc40c921fb911…` | `cef924e7dd9a75a1…` |
 | 2026-12-06 it.serie_a:2627:juventus-udinese:20261206 | 1 | 0 | `354f0abbf77f4632…` | `d42f96fd8c3fd3a3…` |
+| 2026-12-06 us.mls:2627:charlotte-cincinnati:20261206 | 1 | 0 | `f870e8d61c96133b…` | `a59fc062d9a21881…` |
