@@ -846,3 +846,4 @@ Verificar: `python -m qf.publish.hashchain verify`
 | 2026-12-06 fr.ligue_1:2627:troyes-lyon:20261206 | 1 | 0 | `10bd95a463883338…` | `e045c75e52ab9c6e…` |
 | 2026-12-06 it.serie_b:2627:avellino-sudtirol:20261206 | 1 | 0 | `d18537ce58f42768…` | `ed8b028cdcec6213…` |
 | 2026-12-06 it.serie_b:2627:cremonese-catanzaro:20261206 | 1 | 0 | `cbe27d5f7ac3ad8a…` | `836dd3e265c76f41…` |
+| 2026-12-06 gb.premier_league:2627:everton-fulham:20261206 | 1 | 0 | `9703fff3617003f9…` | `7326db7957d35c8d…` |
