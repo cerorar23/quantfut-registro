@@ -848,3 +848,4 @@ Verificar: `python -m qf.publish.hashchain verify`
 | 2026-12-06 it.serie_b:2627:cremonese-catanzaro:20261206 | 1 | 0 | `cbe27d5f7ac3ad8a…` | `836dd3e265c76f41…` |
 | 2026-12-06 gb.premier_league:2627:everton-fulham:20261206 | 1 | 0 | `9703fff3617003f9…` | `7326db7957d35c8d…` |
 | 2026-12-06 gb.premier_league:2627:newcastle-sunderland:20261206 | 1 | 0 | `f74eb6e555acf562…` | `70f1780dea86a46e…` |
+| 2026-12-06 de.bundesliga:2627:schalke04-dortmund:20261206 | 1 | 0 | `d7146fbfa29e6836…` | `0ae3b0ed24c27c6e…` |
