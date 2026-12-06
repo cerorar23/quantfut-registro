@@ -836,3 +836,4 @@ Verificar: `python -m qf.publish.hashchain verify`
 | 2026-12-06 26033951-b219-4abd-a6c9-55b5fe6b4ffe | 0 | 1 | `7d3e9d7f438f0f75…` | `0412b18690f567da…` |
 | 2026-12-06 nl.eredivisie:2627:heerenveen-cambuur:20261206 | 1 | 0 | `7af0c7db8164b754…` | `4dd2cdb3d6346fbf…` |
 | 2026-12-06 it.serie_a:2627:genoa-torino:20261206 | 1 | 0 | `a091740777407363…` | `81ddc27937a8693b…` |
+| 2026-12-06 es.laliga:2627:osasuna-elche:20261206 | 1 | 0 | `ec31f0760ecd6b5a…` | `8b6c09ef228bd4f1…` |
