@@ -834,3 +834,4 @@ Verificar: `python -m qf.publish.hashchain verify`
 | 2026-12-06 | 41 | 0 | `6605b30e3462a585…` | `bab3c61cb25613a7…` |
 | 2026-12-06 tr.super_lig:2627:erzurumspor-kocaelispor:20261206 | 1 | 0 | `4c5641f5dbcde8e6…` | `36499705455eceed…` |
 | 2026-12-06 26033951-b219-4abd-a6c9-55b5fe6b4ffe | 0 | 1 | `7d3e9d7f438f0f75…` | `0412b18690f567da…` |
+| 2026-12-06 nl.eredivisie:2627:heerenveen-cambuur:20261206 | 1 | 0 | `7af0c7db8164b754…` | `4dd2cdb3d6346fbf…` |
