@@ -871,3 +871,4 @@ Verificar: `python -m qf.publish.hashchain verify`
 | 2026-12-06 es.laliga2:2627:girona-valladolid:20261206 | 1 | 0 | `4d1e1368a5ecd2d2…` | `22c4ad0e0e6f20e4…` |
 | 2026-12-06 pt.primeira:2627:famalicao-academicovi:20261206 | 1 | 0 | `661aaa9c46a77b12…` | `1ce1b9da7f6f740f…` |
 | 2026-12-06 us.mls:2627:dallas-stlouiscit:20261206 | 1 | 0 | `dbadfaf418cac1b5…` | `5b49bede5c46acd6…` |
+| 2026-12-06 91eb5d73-4666-401a-bf9f-4005720864ef | 0 | 1 | `6bb9a1d03026090e…` | `be5a5a4ea9524ba7…` |
