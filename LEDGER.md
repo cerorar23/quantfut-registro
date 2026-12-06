@@ -851,3 +851,4 @@ Verificar: `python -m qf.publish.hashchain verify`
 | 2026-12-06 de.bundesliga:2627:schalke04-dortmund:20261206 | 1 | 0 | `d7146fbfa29e6836…` | `0ae3b0ed24c27c6e…` |
 | 2026-12-06 es.laliga:2627:athbilbao-realmadrid:20261206 | 1 | 0 | `14e96a469dbf61f1…` | `03330afd2ece8b0d…` |
 | 2026-12-06 es.laliga2:2627:castellon-almeria:20261206 | 1 | 0 | `1ac8a642d5854106…` | `6c58009cc51ec4ea…` |
+| 2026-12-06 pt.primeira:2627:rioave-casapia:20261206 | 1 | 0 | `71c046868940f362…` | `5dfcdebac40a0047…` |
