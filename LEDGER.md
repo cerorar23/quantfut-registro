@@ -867,3 +867,4 @@ Verificar: `python -m qf.publish.hashchain verify`
 | 2026-12-06 it.serie_b:2627:virtusentel-empoli:20261206 | 1 | 0 | `0048a07f71d1f01f…` | `e0fa8a05bf444ffb…` |
 | 2026-12-06 it.serie_a:2627:milan-parma:20261206 | 1 | 0 | `36fb54cf1ede3120…` | `f1cc3abfb9f43630…` |
 | 2026-12-06 fr.ligue_1:2627:marseille-nice:20261206 | 1 | 0 | `de44bd5c91e0edca…` | `ba9a8475098fdfe9…` |
+| 2026-12-06 es.laliga:2627:athmadrid-betis:20261206 | 1 | 0 | `459c0e1d71a4bb6f…` | `f753acc510ee1468…` |
