@@ -856,3 +856,4 @@ Verificar: `python -m qf.publish.hashchain verify`
 | 2026-12-06 nl.eredivisie:2627:denhaag-excelsior:20261206 | 1 | 0 | `7180c27acf182acc…` | `a68a589c89b603f7…` |
 | 2026-12-06 tr.super_lig:2627:trabzonspor-corumfk:20261206 | 1 | 0 | `504643b55d6e02b1…` | `5f8a916ae6d7aaaa…` |
 | 2026-12-06 it.serie_b:2627:verona-palermo:20261206 | 1 | 0 | `9585ec0a95d6860f…` | `19b03ca523c7fd4d…` |
+| 2026-12-06 de.bundesliga:2627:elversberg-stuttgart:20261206 | 1 | 0 | `3229af8d256f4e49…` | `cc0372048815b233…` |
