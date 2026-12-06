@@ -869,3 +869,4 @@ Verificar: `python -m qf.publish.hashchain verify`
 | 2026-12-06 fr.ligue_1:2627:marseille-nice:20261206 | 1 | 0 | `de44bd5c91e0edca…` | `ba9a8475098fdfe9…` |
 | 2026-12-06 es.laliga:2627:athmadrid-betis:20261206 | 1 | 0 | `459c0e1d71a4bb6f…` | `f753acc510ee1468…` |
 | 2026-12-06 es.laliga2:2627:girona-valladolid:20261206 | 1 | 0 | `4d1e1368a5ecd2d2…` | `22c4ad0e0e6f20e4…` |
+| 2026-12-06 pt.primeira:2627:famalicao-academicovi:20261206 | 1 | 0 | `661aaa9c46a77b12…` | `1ce1b9da7f6f740f…` |
