@@ -864,3 +864,4 @@ Verificar: `python -m qf.publish.hashchain verify`
 | 2026-12-06 es.laliga2:2627:spgijon-granada:20261206 | 1 | 0 | `da5f9f065bb6eadb…` | `344adb619fef6355…` |
 | 2026-12-06 es.laliga2:2627:adceuta-albacete:20261206 | 1 | 0 | `50eb02ad7efdb09f…` | `f282d202c430b127…` |
 | 2026-12-06 pt.primeira:2627:estoril-guimaraes:20261206 | 1 | 0 | `bfbab9a6427a9582…` | `2d5d54d22979036e…` |
+| 2026-12-06 it.serie_b:2627:virtusentel-empoli:20261206 | 1 | 0 | `0048a07f71d1f01f…` | `e0fa8a05bf444ffb…` |
