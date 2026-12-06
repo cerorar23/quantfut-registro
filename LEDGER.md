@@ -841,3 +841,4 @@ Verificar: `python -m qf.publish.hashchain verify`
 | 2026-12-06 tr.super_lig:2627:besiktas-samsunspor:20261206 | 1 | 0 | `0982dee330ddbb54…` | `16d4aa0d28a9020a…` |
 | 2026-12-06 es.laliga2:2627:celtadevig-mallorca:20261206 | 1 | 0 | `4edd82edfb19c0e9…` | `6f3dfb3cd5e3f418…` |
 | 2026-12-06 nl.eredivisie:2627:goaheadeag-twente:20261206 | 1 | 0 | `13e173686046d071…` | `77f2fddecc0c337b…` |
+| 2026-12-06 nl.eredivisie:2627:ajax-utrecht:20261206 | 1 | 0 | `a5a0980bf7557bfd…` | `8af11149241d40e4…` |
