@@ -832,3 +832,4 @@ Verificar: `python -m qf.publish.hashchain verify`
 | 2026-12-06 us.mls:2627:newengland-columbuscre:20261206 | 1 | 0 | `7a8a70f6f8816156…` | `707a2e701b7852b4…` |
 | 2026-12-06 767cd9e9-d2c8-4cdc-86e0-c5f940fb8fe1 | 0 | 1 | `588f8cf23f5049e6…` | `28feba61875ee367…` |
 | 2026-12-06 | 41 | 0 | `6605b30e3462a585…` | `bab3c61cb25613a7…` |
+| 2026-12-06 tr.super_lig:2627:erzurumspor-kocaelispor:20261206 | 1 | 0 | `4c5641f5dbcde8e6…` | `36499705455eceed…` |
