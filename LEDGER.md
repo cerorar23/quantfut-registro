@@ -839,3 +839,4 @@ Verificar: `python -m qf.publish.hashchain verify`
 | 2026-12-06 es.laliga:2627:osasuna-elche:20261206 | 1 | 0 | `ec31f0760ecd6b5a…` | `8b6c09ef228bd4f1…` |
 | 2026-12-06 tr.super_lig:2627:genclerbirli-eyupspor:20261206 | 1 | 0 | `3b4a7f0835a71f1b…` | `49aba05b35620419…` |
 | 2026-12-06 tr.super_lig:2627:besiktas-samsunspor:20261206 | 1 | 0 | `0982dee330ddbb54…` | `16d4aa0d28a9020a…` |
+| 2026-12-06 es.laliga2:2627:celtadevig-mallorca:20261206 | 1 | 0 | `4edd82edfb19c0e9…` | `6f3dfb3cd5e3f418…` |
