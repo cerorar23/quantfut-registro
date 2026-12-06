@@ -861,3 +861,4 @@ Verificar: `python -m qf.publish.hashchain verify`
 | 2026-12-06 it.serie_a:2627:juventus-udinese:20261206 | 1 | 0 | `354f0abbf77f4632…` | `d42f96fd8c3fd3a3…` |
 | 2026-12-06 us.mls:2627:charlotte-cincinnati:20261206 | 1 | 0 | `f870e8d61c96133b…` | `a59fc062d9a21881…` |
 | 2026-12-06 es.laliga:2627:getafe-valencia:20261206 | 1 | 0 | `98bbab715a651783…` | `97f0d95b8a05406b…` |
+| 2026-12-06 es.laliga2:2627:spgijon-granada:20261206 | 1 | 0 | `da5f9f065bb6eadb…` | `344adb619fef6355…` |
