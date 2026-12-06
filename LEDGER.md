@@ -830,3 +830,4 @@ Verificar: `python -m qf.publish.hashchain verify`
 | 2026-12-05 pt.primeira:2627:spbraga-arouca:20261205 | 1 | 0 | `d4c46802f69ed91e…` | `0ece8188e9ef560d…` |
 | 2026-12-05 c57e6eac-d669-4c66-89b0-c5581df355fe | 0 | 1 | `1d1756254b23a163…` | `e604c680d4d84af4…` |
 | 2026-12-06 us.mls:2627:newengland-columbuscre:20261206 | 1 | 0 | `7a8a70f6f8816156…` | `707a2e701b7852b4…` |
+| 2026-12-06 767cd9e9-d2c8-4cdc-86e0-c5f940fb8fe1 | 0 | 1 | `588f8cf23f5049e6…` | `28feba61875ee367…` |
