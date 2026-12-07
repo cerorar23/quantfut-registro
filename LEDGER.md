@@ -877,3 +877,4 @@ Verificar: `python -m qf.publish.hashchain verify`
 | 2026-12-06 us.mls:2627:vancouverwh-sanjoseear:20261206 | 1 | 0 | `23d7fb1e99e0ffdc…` | `ee4659a9bfd2e9e9…` |
 | 2026-12-07 ar.primera:2627:rosariocent-bocajuniors:20261206 | 1 | 0 | `483cdf3716e5b3d3…` | `98209b231eda4a6b…` |
 | 2026-12-07 | 7 | 0 | `2ff469c583eabd1d…` | `72dd853c14fbd0b4…` |
+| 2026-12-07 es.laliga2:2627:burgos-cadiz:20261207 | 1 | 0 | `5cf657cba1bc79c1…` | `e3784ce874cdeca1…` |
