@@ -882,3 +882,4 @@ Verificar: `python -m qf.publish.hashchain verify`
 | 2026-12-07 it.serie_a:2627:venezia-sassuolo:20261207 | 1 | 0 | `ff144297b0da1fbf…` | `4ab53d3e42e23475…` |
 | 2026-12-07 es.laliga2:2627:cordoba-laspalmas:20261207 | 1 | 0 | `3dd16a2c8d11084b…` | `03610f43047be512…` |
 | 2026-12-07 it.serie_a:2627:fiorentina-cagliari:20261207 | 1 | 0 | `41ccfc643b0c8a45…` | `651b840f99849bbe…` |
+| 2026-12-07 es.laliga:2627:sevilla-malaga:20261207 | 1 | 0 | `ea6fde340a2d9394…` | `2bf2a877c63f82d7…` |
