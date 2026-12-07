@@ -879,3 +879,4 @@ Verificar: `python -m qf.publish.hashchain verify`
 | 2026-12-07 | 7 | 0 | `2ff469c583eabd1d…` | `72dd853c14fbd0b4…` |
 | 2026-12-07 es.laliga2:2627:burgos-cadiz:20261207 | 1 | 0 | `5cf657cba1bc79c1…` | `e3784ce874cdeca1…` |
 | 2026-12-07 tr.super_lig:2627:kasmpasa-goztepe:20261207 | 1 | 0 | `5e091273f64640b4…` | `1fdc40fb284075fd…` |
+| 2026-12-07 it.serie_a:2627:venezia-sassuolo:20261207 | 1 | 0 | `ff144297b0da1fbf…` | `4ab53d3e42e23475…` |
