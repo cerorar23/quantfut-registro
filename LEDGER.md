@@ -875,3 +875,4 @@ Verificar: `python -m qf.publish.hashchain verify`
 | 2026-12-06 ar.primera:2627:riverplate-independient:20261205 | 1 | 0 | `a79adf1789df9b2e…` | `1c8cfee6c6674fda…` |
 | 2026-12-06 3419f1e8-1a60-4517-8b5e-899bfe3f9279 | 0 | 1 | `a6a98a81b4eff43d…` | `c20c46c9c30041d5…` |
 | 2026-12-06 us.mls:2627:vancouverwh-sanjoseear:20261206 | 1 | 0 | `23d7fb1e99e0ffdc…` | `ee4659a9bfd2e9e9…` |
+| 2026-12-07 ar.primera:2627:rosariocent-bocajuniors:20261206 | 1 | 0 | `483cdf3716e5b3d3…` | `98209b231eda4a6b…` |
