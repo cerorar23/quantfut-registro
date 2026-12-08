@@ -884,3 +884,4 @@ Verificar: `python -m qf.publish.hashchain verify`
 | 2026-12-07 it.serie_a:2627:fiorentina-cagliari:20261207 | 1 | 0 | `41ccfc643b0c8a45…` | `651b840f99849bbe…` |
 | 2026-12-07 es.laliga:2627:sevilla-malaga:20261207 | 1 | 0 | `ea6fde340a2d9394…` | `2bf2a877c63f82d7…` |
 | 2026-12-07 pt.primeira:2627:alverca-moreirense:20261207 | 1 | 0 | `84124a9073d2bffa…` | `f3e0da7e14e7f8e0…` |
+| 2026-12-08 | 9 | 0 | `6dc608b5523ad556…` | `a9b78190ca469b86…` |
