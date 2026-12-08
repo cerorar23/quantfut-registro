@@ -889,3 +889,4 @@ Verificar: `python -m qf.publish.hashchain verify`
 | 2026-12-08 it.serie_b:2627:carrarese-pisa:20261208 | 1 | 0 | `ed6229a9c367f047…` | `aec8d33c97ee2575…` |
 | 2026-12-08 it.serie_b:2627:vicenzavirt-mantova:20261208 | 1 | 0 | `c54e410f8bffca75…` | `f151a1e77d3bce72…` |
 | 2026-12-08 a3a9e9c8-0010-4f05-9f1c-2779a1ad482f | 0 | 1 | `51884e19d4e10ccb…` | `3e337bd7d054b67b…` |
+| 2026-12-08 it.serie_b:2627:ascoli-juvestabia:20261208 | 1 | 0 | `e0ab24919594cb6b…` | `ce51ed60bc5853a1…` |
