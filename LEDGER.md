@@ -893,3 +893,4 @@ Verificar: `python -m qf.publish.hashchain verify`
 | 2026-12-08 66946b72-13d3-4096-9acb-fe4c68509232 | 0 | 1 | `232b09f225451aad…` | `75bebf0ede46bdf4…` |
 | 2026-12-08 it.serie_b:2627:sampdoria-modena:20261208 | 1 | 0 | `bd3d476748afacc6…` | `da9f4c140e09a90f…` |
 | 2026-12-08 e89a5ca7-0718-4c88-bcc4-8a37d51dfa67 | 0 | 1 | `84c0c7811650b921…` | `2e1170eb68e89e2b…` |
+| 2026-12-08 eu.ucl:2627:manchesteru-rbleipzig:20261208 | 1 | 0 | `fd5aa3b056f62ebe…` | `7c80f777ef92e558…` |
