@@ -895,3 +895,4 @@ Verificar: `python -m qf.publish.hashchain verify`
 | 2026-12-08 e89a5ca7-0718-4c88-bcc4-8a37d51dfa67 | 0 | 1 | `84c0c7811650b921…` | `2e1170eb68e89e2b…` |
 | 2026-12-08 eu.ucl:2627:manchesteru-rbleipzig:20261208 | 1 | 0 | `fd5aa3b056f62ebe…` | `7c80f777ef92e558…` |
 | 2026-12-08 eu.ucl:2627:astonvilla-parissg:20261208 | 1 | 0 | `18f3fac12f01a672…` | `93f75d2c526366c3…` |
+| 2026-12-08 eu.ucl:2627:roma-splisbon:20261208 | 1 | 0 | `0b412057d9185f88…` | `9e40cdf280ad87f4…` |
