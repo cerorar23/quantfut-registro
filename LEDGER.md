@@ -887,3 +887,4 @@ Verificar: `python -m qf.publish.hashchain verify`
 | 2026-12-08 | 9 | 0 | `6dc608b5523ad556…` | `a9b78190ca469b86…` |
 | 2026-12-08 it.serie_b:2627:benevento-padova:20261208 | 1 | 0 | `6330ec2ead67e418…` | `34ac4c63e32ade0e…` |
 | 2026-12-08 it.serie_b:2627:carrarese-pisa:20261208 | 1 | 0 | `ed6229a9c367f047…` | `aec8d33c97ee2575…` |
+| 2026-12-08 it.serie_b:2627:vicenzavirt-mantova:20261208 | 1 | 0 | `c54e410f8bffca75…` | `f151a1e77d3bce72…` |
