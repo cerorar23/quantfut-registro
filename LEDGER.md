@@ -907,3 +907,4 @@ Verificar: `python -m qf.publish.hashchain verify`
 | 2026-12-09 it.serie_b:2627:verona-avellino:20261209 | 1 | 0 | `ce372e3edfb6941a…` | `a414cf25a5645471…` |
 | 2026-12-09 it.serie_b:2627:palermo-cremonese:20261209 | 1 | 0 | `2d64479b8df21db0…` | `0731afdbecc59241…` |
 | 2026-12-09 it.serie_b:2627:arezzo-cesena:20261209 | 1 | 0 | `223781dbec2c13fc…` | `21bd22f03ed46d1a…` |
+| 2026-12-09 es.laliga:2627:vallecano-athbilbao:20261209 | 1 | 0 | `16694231bd41ea12…` | `4f02381b17694228…` |
