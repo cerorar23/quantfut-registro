@@ -919,3 +919,4 @@ Verificar: `python -m qf.publish.hashchain verify`
 | 2026-12-09 es.laliga2:2627:granada-tenerife:20261209 | 1 | 0 | `86ecd09630b7d265…` | `d6e08a7175fd2c74…` |
 | 2026-12-09 es.laliga2:2627:castellon-eibar:20261209 | 1 | 0 | `2b0ea3054a827f73…` | `888ad57ee0f80c2e…` |
 | 2026-12-09 62567914-6e05-48f3-b146-51a431f0d4ef | 0 | 1 | `cc068126969ec084…` | `0c322768c5fffc7c…` |
+| 2026-12-09 95c88dfb-9bb7-4614-b1c4-c2ea156981a2 | 0 | 1 | `6df1c38f9de2b0b7…` | `a9ba6a4931c61eaa…` |
