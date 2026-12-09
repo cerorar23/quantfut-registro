@@ -914,3 +914,4 @@ Verificar: `python -m qf.publish.hashchain verify`
 | 2026-12-09 eu.ucl:2627:arsenal-realmadrid:20261209 | 1 | 0 | `b31f6e0848217cdf…` | `e8ddf3f6598cbfc5…` |
 | 2026-12-09 eu.ucl:2627:psveindhove-athmadrid:20261209 | 1 | 0 | `db82b0f590ce2c26…` | `999a8346606e3f9d…` |
 | 2026-12-09 eu.ucl:2627:dortmund-internaziona:20261209 | 1 | 0 | `f04c02188ed19507…` | `8d65d6f79844f4f5…` |
+| 2026-12-09 eu.ucl:2627:stuttgart-lille:20261209 | 1 | 0 | `6e10e24461704f54…` | `1a7e9b6c93097608…` |
