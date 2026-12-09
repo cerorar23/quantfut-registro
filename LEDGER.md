@@ -910,3 +910,4 @@ Verificar: `python -m qf.publish.hashchain verify`
 | 2026-12-09 es.laliga:2627:vallecano-athbilbao:20261209 | 1 | 0 | `16694231bd41ea12…` | `4f02381b17694228…` |
 | 2026-12-09 it.serie_b:2627:empoli-sudtirol:20261209 | 1 | 0 | `95858f775dd02abc…` | `dafb0d90f4e6f58b…` |
 | 2026-12-09 it.serie_b:2627:catanzaro-virtusentel:20261209 | 1 | 0 | `d1fe03295f39b866…` | `e332f82fb425f9f1…` |
+| 2026-12-09 3740092e-e079-423d-bae9-903f4aba98f2 | 0 | 1 | `5a6d737c02e7b958…` | `1fc95cac930f07e7…` |
