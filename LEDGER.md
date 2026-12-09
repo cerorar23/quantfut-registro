@@ -899,3 +899,4 @@ Verificar: `python -m qf.publish.hashchain verify`
 | 2026-12-08 eu.ucl:2627:manchesterc-barcelona:20261208 | 1 | 0 | `c51bf8c920e2aece…` | `928640a68e7b8182…` |
 | 2026-12-08 3160b746-7093-4d61-bca8-da6ed1d81061 | 0 | 1 | `8feaddb1ba3a4d76…` | `1010c03ec58c33a1…` |
 | 2026-12-09 80c45c98-34fa-4463-bd61-b2657e37f58a | 0 | 1 | `267d43e9b1b37385…` | `61252fdb242ff679…` |
+| 2026-12-09 | 14 | 0 | `b7988f68733f1103…` | `8025cfe880ea17d4…` |
