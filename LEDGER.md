@@ -906,3 +906,4 @@ Verificar: `python -m qf.publish.hashchain verify`
 | 2026-12-09 eu.ucl:2627:betis-como:20261209 | 1 | 0 | `0ea49b8682e103c1…` | `aef0a933b02737d6…` |
 | 2026-12-09 it.serie_b:2627:verona-avellino:20261209 | 1 | 0 | `ce372e3edfb6941a…` | `a414cf25a5645471…` |
 | 2026-12-09 it.serie_b:2627:palermo-cremonese:20261209 | 1 | 0 | `2d64479b8df21db0…` | `0731afdbecc59241…` |
+| 2026-12-09 it.serie_b:2627:arezzo-cesena:20261209 | 1 | 0 | `223781dbec2c13fc…` | `21bd22f03ed46d1a…` |
