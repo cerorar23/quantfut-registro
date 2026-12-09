@@ -917,3 +917,4 @@ Verificar: `python -m qf.publish.hashchain verify`
 | 2026-12-09 eu.ucl:2627:stuttgart-lille:20261209 | 1 | 0 | `6e10e24461704f54…` | `1a7e9b6c93097608…` |
 | 2026-12-09 eu.ucl:2627:liverpool-porto:20261209 | 1 | 0 | `9acdb53b51e140da…` | `e372dc45fde4a237…` |
 | 2026-12-09 es.laliga2:2627:granada-tenerife:20261209 | 1 | 0 | `86ecd09630b7d265…` | `d6e08a7175fd2c74…` |
+| 2026-12-09 es.laliga2:2627:castellon-eibar:20261209 | 1 | 0 | `2b0ea3054a827f73…` | `888ad57ee0f80c2e…` |
