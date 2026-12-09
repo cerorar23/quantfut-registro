@@ -903,3 +903,4 @@ Verificar: `python -m qf.publish.hashchain verify`
 | 2026-12-09 eaae52f0-d550-4a4d-9dbc-618ee5c63353 | 0 | 1 | `116f78721a12f565…` | `2b755e5a90743539…` |
 | 2026-12-09 1beaf901-1e8c-48c3-8c2a-f072d913e93b | 0 | 1 | `f63de7d263f5948a…` | `c0af2cbc73dec8c1…` |
 | 2026-12-09 af4017b2-ca53-4863-b097-0d5808c1e505 | 0 | 1 | `807978edab7f063d…` | `996a5140cbc182d0…` |
+| 2026-12-09 eu.ucl:2627:betis-como:20261209 | 1 | 0 | `0ea49b8682e103c1…` | `aef0a933b02737d6…` |
