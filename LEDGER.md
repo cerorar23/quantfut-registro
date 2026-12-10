@@ -923,3 +923,4 @@ Verificar: `python -m qf.publish.hashchain verify`
 | 2026-12-10 f189172d-fe92-4937-9404-72de0981c38b | 0 | 1 | `e5e7be927da399fb…` | `1e0ace97ad39035d…` |
 | 2026-12-10 e96e1c30-f4e4-4717-b95e-f67ba00aff58 | 0 | 1 | `4bbb74c401e198fc…` | `f1078a571c3a8a2b…` |
 | 2026-12-10 cb74ffb2-e53c-4f5c-9c44-1aeff7b02ded | 0 | 1 | `5d18bcc438533516…` | `767cb6b563a1c834…` |
+| 2026-12-10 | 4 | 0 | `d850d23704c962fa…` | `ada50d3cf9010ba6…` |
