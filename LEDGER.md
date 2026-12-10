@@ -925,3 +925,4 @@ Verificar: `python -m qf.publish.hashchain verify`
 | 2026-12-10 cb74ffb2-e53c-4f5c-9c44-1aeff7b02ded | 0 | 1 | `5d18bcc438533516…` | `767cb6b563a1c834…` |
 | 2026-12-10 | 4 | 0 | `d850d23704c962fa…` | `ada50d3cf9010ba6…` |
 | 2026-12-10 1f755caa-3b4b-455f-a7bd-4498124b6163 | 0 | 1 | `626bd106c30697d8…` | `93167905a11ca31d…` |
+| 2026-12-10 0c689706-0852-489c-8b81-329a40e1dd98 | 0 | 1 | `81ccbd81c3862e25…` | `d1b681f7e62d4ed0…` |
