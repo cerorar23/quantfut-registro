@@ -927,3 +927,4 @@ Verificar: `python -m qf.publish.hashchain verify`
 | 2026-12-10 1f755caa-3b4b-455f-a7bd-4498124b6163 | 0 | 1 | `626bd106c30697d8…` | `93167905a11ca31d…` |
 | 2026-12-10 0c689706-0852-489c-8b81-329a40e1dd98 | 0 | 1 | `81ccbd81c3862e25…` | `d1b681f7e62d4ed0…` |
 | 2026-12-10 fd08b40b-bb73-42cd-9c68-900d6f57943d | 0 | 1 | `8f1d10eeabdfd93d…` | `052a1abf8409d324…` |
+| 2026-12-10 eu.uel:2627:marseille-celta:20261210 | 1 | 0 | `a313d73e6b0ae0e3…` | `84b5d280d59ff3c3…` |
