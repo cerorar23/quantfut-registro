@@ -939,3 +939,4 @@ Verificar: `python -m qf.publish.hashchain verify`
 | 2026-12-11 es.laliga2:2627:almeria-albacete:20261211 | 1 | 0 | `f77052cdae12a7ab…` | `8543158b5253ed12…` |
 | 2026-12-11 it.serie_a:2627:udinese-frosinone:20261211 | 1 | 0 | `4d59487c23b34b48…` | `cbde305b3f3b7c5a…` |
 | 2026-12-11 fr.ligue_1:2627:toulouse-auxerre:20261211 | 1 | 0 | `08408ad64d87a79e…` | `09c8e9feec140924…` |
+| 2026-12-11 es.laliga:2627:sevilla-elche:20261211 | 1 | 0 | `ca87d7b005725e6f…` | `6c2912fdaa2440f2…` |
