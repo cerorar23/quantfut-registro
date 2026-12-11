@@ -937,3 +937,4 @@ Verificar: `python -m qf.publish.hashchain verify`
 | 2026-12-11 tr.super_lig:2627:corumfk-amed:20261211 | 1 | 0 | `d47cd43cf1b0a90f…` | `6a199df165e55d6c…` |
 | 2026-12-11 de.bundesliga:2627:hamburg-schalke04:20261211 | 1 | 0 | `9122f63ffb19ffa5…` | `d8aaee6ce5296280…` |
 | 2026-12-11 es.laliga2:2627:almeria-albacete:20261211 | 1 | 0 | `f77052cdae12a7ab…` | `8543158b5253ed12…` |
+| 2026-12-11 it.serie_a:2627:udinese-frosinone:20261211 | 1 | 0 | `4d59487c23b34b48…` | `cbde305b3f3b7c5a…` |
