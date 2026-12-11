@@ -938,3 +938,4 @@ Verificar: `python -m qf.publish.hashchain verify`
 | 2026-12-11 de.bundesliga:2627:hamburg-schalke04:20261211 | 1 | 0 | `9122f63ffb19ffa5…` | `d8aaee6ce5296280…` |
 | 2026-12-11 es.laliga2:2627:almeria-albacete:20261211 | 1 | 0 | `f77052cdae12a7ab…` | `8543158b5253ed12…` |
 | 2026-12-11 it.serie_a:2627:udinese-frosinone:20261211 | 1 | 0 | `4d59487c23b34b48…` | `cbde305b3f3b7c5a…` |
+| 2026-12-11 fr.ligue_1:2627:toulouse-auxerre:20261211 | 1 | 0 | `08408ad64d87a79e…` | `09c8e9feec140924…` |
