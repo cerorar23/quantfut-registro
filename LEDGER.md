@@ -934,3 +934,4 @@ Verificar: `python -m qf.publish.hashchain verify`
 | 2026-12-11 fa33a04b-b61c-49a5-9e57-5b06e7be8944 | 0 | 1 | `6b18b15a92f4fd44…` | `f90bf00db4d867da…` |
 | 2026-12-11 | 8 | 0 | `24da95eb0732a81c…` | `5808a2bcb04eca43…` |
 | 2026-12-11 8386035f-87b1-411c-aa6f-537e8e83ae1d | 0 | 1 | `c8e1bf62b42f6043…` | `6e756f4ee3a8373f…` |
+| 2026-12-11 tr.super_lig:2627:corumfk-amed:20261211 | 1 | 0 | `d47cd43cf1b0a90f…` | `6a199df165e55d6c…` |
