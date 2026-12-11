@@ -931,3 +931,4 @@ Verificar: `python -m qf.publish.hashchain verify`
 | 2026-12-10 eu.uel:2627:leverkusen-besiktas:20261210 | 1 | 0 | `cbda3b195a6e3403…` | `509d9ca64f907eea…` |
 | 2026-12-10 eu.uel:2627:milan-sunderland:20261210 | 1 | 0 | `2370534534fe038c…` | `4641c14e028d848a…` |
 | 2026-12-11 mx.liga_mx:2627:cruzazul-guadalajara:20261210 | 1 | 0 | `44928c67d74ce117…` | `5ba1fb94fba36662…` |
+| 2026-12-11 fa33a04b-b61c-49a5-9e57-5b06e7be8944 | 0 | 1 | `6b18b15a92f4fd44…` | `f90bf00db4d867da…` |
