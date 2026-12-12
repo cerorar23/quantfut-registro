@@ -953,3 +953,4 @@ Verificar: `python -m qf.publish.hashchain verify`
 | 2026-12-12 it.serie_a:2627:venezia-cagliari:20261212 | 1 | 0 | `ce4000beed0502c9…` | `7d640b122ab5782c…` |
 | 2026-12-12 de.bundesliga:2627:stuttgart-unionberlin:20261212 | 1 | 0 | `270327a8d2e7cb44…` | `48cb9320a203fea5…` |
 | 2026-12-12 de.bundesliga:2627:paderborn-elversberg:20261212 | 1 | 0 | `21273b72d9f2edd8…` | `d6ff20463766db5b…` |
+| 2026-12-12 de.bundesliga:2627:koln-rbleipzig:20261212 | 1 | 0 | `cc0cefd709a26e6a…` | `ae449a1f3f61241b…` |
