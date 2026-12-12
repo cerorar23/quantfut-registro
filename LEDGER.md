@@ -945,3 +945,4 @@ Verificar: `python -m qf.publish.hashchain verify`
 | 2026-12-12 | 43 | 0 | `b6f35cdf0d8a7c55…` | `8998447c219c2220…` |
 | 2026-12-12 tr.super_lig:2627:erzurumspor-kasmpasa:20261212 | 1 | 0 | `3e5b6ca9f6ece495…` | `c486a6d834fcb7e0…` |
 | 2026-12-12 es.laliga:2627:levante-alaves:20261212 | 1 | 0 | `ef4380b3f08c9abe…` | `5372f7438bd3f2a2…` |
+| 2026-12-12 tr.super_lig:2627:alanyaspor-samsunspor:20261212 | 1 | 0 | `7e730d24e6913b6f…` | `0e3383c494fae39e…` |
