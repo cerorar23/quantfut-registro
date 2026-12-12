@@ -969,3 +969,4 @@ Verificar: `python -m qf.publish.hashchain verify`
 | 2026-12-12 it.serie_a:2627:lecce-sassuolo:20261212 | 1 | 0 | `e227cbda9fb60a38…` | `7833ebf24181c490…` |
 | 2026-12-12 es.laliga:2627:malaga-barcelona:20261212 | 1 | 0 | `7294bf031b851c88…` | `5dc615f11cf6de1b…` |
 | 2026-12-12 gb.premier_league:2627:manchesterc-chelsea:20261212 | 1 | 0 | `60bca0c907c72a69…` | `5bff9e0922549c52…` |
+| 2026-12-12 de.bundesliga:2627:mgladbach-einfrankfur:20261212 | 1 | 0 | `cf6686d1c93e2c5f…` | `516b0d7f04966723…` |
