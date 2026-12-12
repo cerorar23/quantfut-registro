@@ -973,3 +973,4 @@ Verificar: `python -m qf.publish.hashchain verify`
 | 2026-12-12 es.laliga2:2627:oviedo-realsocieda:20261212 | 1 | 0 | `bd7bbf694b33a861…` | `fe18c058e6dd3f24…` |
 | 2026-12-12 nl.eredivisie:2627:heerenveen-goaheadeag:20261212 | 1 | 0 | `b81b7a78230decee…` | `604d7de126a5684a…` |
 | 2026-12-12 pt.primeira:2627:maritimo-rioave:20261212 | 1 | 0 | `4e082d1bcef817c3…` | `5fc4dbbfd264e54a…` |
+| 2026-12-12 it.serie_b:2627:sampdoria-vicenzavirt:20261212 | 1 | 0 | `9cdf63b1dc81b2f8…` | `bc965e951a67be02…` |
