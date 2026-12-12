@@ -955,3 +955,4 @@ Verificar: `python -m qf.publish.hashchain verify`
 | 2026-12-12 de.bundesliga:2627:paderborn-elversberg:20261212 | 1 | 0 | `21273b72d9f2edd8…` | `d6ff20463766db5b…` |
 | 2026-12-12 de.bundesliga:2627:koln-rbleipzig:20261212 | 1 | 0 | `cc0cefd709a26e6a…` | `ae449a1f3f61241b…` |
 | 2026-12-12 de.bundesliga:2627:dortmund-augsburg:20261212 | 1 | 0 | `17ca8b1816b59fcb…` | `faeb69bc39e66e2a…` |
+| 2026-12-12 gb.premier_league:2627:ipswich-newcastle:20261212 | 1 | 0 | `ba49c0aeb5182a14…` | `a906b716610d4e93…` |
