@@ -980,3 +980,4 @@ Verificar: `python -m qf.publish.hashchain verify`
 | 2026-12-12 fr.ligue_1:2627:brest-troyes:20261212 | 1 | 0 | `7bf01d011e6bcd01…` | `faed1c68fe85f8ad…` |
 | 2026-12-12 fr.ligue_1:2627:lehavre-lemans:20261212 | 1 | 0 | `743d594a8169da49…` | `144eaa2bc81377dc…` |
 | 2026-12-12 es.laliga:2627:betis-racingsanta:20261212 | 1 | 0 | `be0ea47dc35628bf…` | `056ed583119d1105…` |
+| 2026-12-12 nl.eredivisie:2627:zwolle-excelsior:20261212 | 1 | 0 | `589d8fd43bffd6aa…` | `113661cdbf95e7b3…` |
