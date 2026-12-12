@@ -957,3 +957,4 @@ Verificar: `python -m qf.publish.hashchain verify`
 | 2026-12-12 de.bundesliga:2627:dortmund-augsburg:20261212 | 1 | 0 | `17ca8b1816b59fcb…` | `faeb69bc39e66e2a…` |
 | 2026-12-12 gb.premier_league:2627:ipswich-newcastle:20261212 | 1 | 0 | `ba49c0aeb5182a14…` | `a906b716610d4e93…` |
 | 2026-12-12 gb.premier_league:2627:liverpool-leeds:20261212 | 1 | 0 | `e87cc61c752a62c4…` | `fe347a5f798f8631…` |
+| 2026-12-12 gb.premier_league:2627:fulham-brentford:20261212 | 1 | 0 | `8c9048f996c43a77…` | `4a437bd1c0b36292…` |
