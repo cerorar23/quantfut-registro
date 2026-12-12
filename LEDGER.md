@@ -979,3 +979,4 @@ Verificar: `python -m qf.publish.hashchain verify`
 | 2026-12-12 fr.ligue_1:2627:angers-strasbourg:20261212 | 1 | 0 | `e7b553bd5e9c016d…` | `94cdfcb07ad84d1e…` |
 | 2026-12-12 fr.ligue_1:2627:brest-troyes:20261212 | 1 | 0 | `7bf01d011e6bcd01…` | `faed1c68fe85f8ad…` |
 | 2026-12-12 fr.ligue_1:2627:lehavre-lemans:20261212 | 1 | 0 | `743d594a8169da49…` | `144eaa2bc81377dc…` |
+| 2026-12-12 es.laliga:2627:betis-racingsanta:20261212 | 1 | 0 | `be0ea47dc35628bf…` | `056ed583119d1105…` |
