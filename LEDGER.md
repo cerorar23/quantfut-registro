@@ -964,3 +964,4 @@ Verificar: `python -m qf.publish.hashchain verify`
 | 2026-12-12 nl.eredivisie:2627:utrecht-forsittard:20261212 | 1 | 0 | `6cd53bbf61c90ed7…` | `8050b68db1b28147…` |
 | 2026-12-12 pt.primeira:2627:estoril-santaclara:20261212 | 1 | 0 | `961ed527b1792a77…` | `0959e263b06a0562…` |
 | 2026-12-12 tr.super_lig:2627:eyupspor-galatasaray:20261212 | 1 | 0 | `98b132604fa1cf5d…` | `ced9ff93c553f360…` |
+| 2026-12-12 it.serie_b:2627:cesena-palermo:20261212 | 1 | 0 | `a9d829b9e14824a9…` | `e3bb8d139321fe14…` |
