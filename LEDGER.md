@@ -962,3 +962,4 @@ Verificar: `python -m qf.publish.hashchain verify`
 | 2026-12-12 es.laliga:2627:villarreal-vallecano:20261212 | 1 | 0 | `023b3792fa8eb7d6…` | `90cfd26eb34b4509…` |
 | 2026-12-12 es.laliga2:2627:cadiz-sabadell:20261212 | 1 | 0 | `bdf53c0d9e1aab48…` | `3cbcdfefd49cdfaa…` |
 | 2026-12-12 nl.eredivisie:2627:utrecht-forsittard:20261212 | 1 | 0 | `6cd53bbf61c90ed7…` | `8050b68db1b28147…` |
+| 2026-12-12 pt.primeira:2627:estoril-santaclara:20261212 | 1 | 0 | `961ed527b1792a77…` | `0959e263b06a0562…` |
