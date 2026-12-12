@@ -982,3 +982,4 @@ Verificar: `python -m qf.publish.hashchain verify`
 | 2026-12-12 es.laliga:2627:betis-racingsanta:20261212 | 1 | 0 | `be0ea47dc35628bf…` | `056ed583119d1105…` |
 | 2026-12-12 nl.eredivisie:2627:zwolle-excelsior:20261212 | 1 | 0 | `589d8fd43bffd6aa…` | `113661cdbf95e7b3…` |
 | 2026-12-12 es.laliga2:2627:laspalmas-celtadevig:20261212 | 1 | 0 | `13f53c5e1b26d4c2…` | `ec7667afbdf1b0bc…` |
+| 2026-12-12 pt.primeira:2627:gilvicente-splisbon:20261212 | 1 | 0 | `10aa3a67a34fd3a5…` | `4dfea47c739b06ca…` |
