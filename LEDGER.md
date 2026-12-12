@@ -966,3 +966,4 @@ Verificar: `python -m qf.publish.hashchain verify`
 | 2026-12-12 tr.super_lig:2627:eyupspor-galatasaray:20261212 | 1 | 0 | `98b132604fa1cf5d…` | `ced9ff93c553f360…` |
 | 2026-12-12 it.serie_b:2627:cesena-palermo:20261212 | 1 | 0 | `a9d829b9e14824a9…` | `e3bb8d139321fe14…` |
 | 2026-12-12 fr.ligue_1:2627:parissg-paris:20261212 | 1 | 0 | `760910a756570fb7…` | `2a05e494d7a0b856…` |
+| 2026-12-12 it.serie_a:2627:lecce-sassuolo:20261212 | 1 | 0 | `e227cbda9fb60a38…` | `7833ebf24181c490…` |
