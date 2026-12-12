@@ -975,3 +975,4 @@ Verificar: `python -m qf.publish.hashchain verify`
 | 2026-12-12 pt.primeira:2627:maritimo-rioave:20261212 | 1 | 0 | `4e082d1bcef817c3…` | `5fc4dbbfd264e54a…` |
 | 2026-12-12 it.serie_b:2627:sampdoria-vicenzavirt:20261212 | 1 | 0 | `9cdf63b1dc81b2f8…` | `bc965e951a67be02…` |
 | 2026-12-12 it.serie_a:2627:como-bologna:20261212 | 1 | 0 | `97f698b2e8e69b0d…` | `ad3988eb1e3f7322…` |
+| 2026-12-12 fr.ligue_1:2627:nice-lens:20261212 | 1 | 0 | `d42c2280f45ef450…` | `c1573e022a3f6ac2…` |
