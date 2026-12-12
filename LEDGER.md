@@ -960,3 +960,4 @@ Verificar: `python -m qf.publish.hashchain verify`
 | 2026-12-12 gb.premier_league:2627:fulham-brentford:20261212 | 1 | 0 | `8c9048f996c43a77…` | `4a437bd1c0b36292…` |
 | 2026-12-12 nl.eredivisie:2627:twente-spartarotte:20261212 | 1 | 0 | `855fe994827c6c28…` | `dcd5c6b08d9f44ba…` |
 | 2026-12-12 es.laliga:2627:villarreal-vallecano:20261212 | 1 | 0 | `023b3792fa8eb7d6…` | `90cfd26eb34b4509…` |
+| 2026-12-12 es.laliga2:2627:cadiz-sabadell:20261212 | 1 | 0 | `bdf53c0d9e1aab48…` | `3cbcdfefd49cdfaa…` |
