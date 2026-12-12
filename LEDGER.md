@@ -984,3 +984,4 @@ Verificar: `python -m qf.publish.hashchain verify`
 | 2026-12-12 es.laliga2:2627:laspalmas-celtadevig:20261212 | 1 | 0 | `13f53c5e1b26d4c2…` | `ec7667afbdf1b0bc…` |
 | 2026-12-12 pt.primeira:2627:gilvicente-splisbon:20261212 | 1 | 0 | `10aa3a67a34fd3a5…` | `4dfea47c739b06ca…` |
 | 2026-12-12 ar.primera:2627:riverplate-rosariocent:20261212 | 1 | 0 | `242336869cebd96b…` | `567ce8d3cb7cdd09…` |
+| 2026-12-12 us.mls:2627:newengland-charlotte:20261212 | 1 | 0 | `c64ff76c64a6d240…` | `bada446d2b86a020…` |
