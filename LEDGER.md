@@ -941,3 +941,4 @@ Verificar: `python -m qf.publish.hashchain verify`
 | 2026-12-11 fr.ligue_1:2627:toulouse-auxerre:20261211 | 1 | 0 | `08408ad64d87a79e…` | `09c8e9feec140924…` |
 | 2026-12-11 es.laliga:2627:sevilla-elche:20261211 | 1 | 0 | `ca87d7b005725e6f…` | `6c2912fdaa2440f2…` |
 | 2026-12-11 pt.primeira:2627:academicovi-arouca:20261211 | 1 | 0 | `b6466cc71269b48e…` | `4e03f347858944a1…` |
+| 2026-12-12 mx.liga_mx:2627:unampumas-america:20261212 | 1 | 0 | `a2c19808d4e4502c…` | `7886ac0002e5bad5…` |
