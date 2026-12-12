@@ -947,3 +947,4 @@ Verificar: `python -m qf.publish.hashchain verify`
 | 2026-12-12 es.laliga:2627:levante-alaves:20261212 | 1 | 0 | `ef4380b3f08c9abe…` | `5372f7438bd3f2a2…` |
 | 2026-12-12 tr.super_lig:2627:alanyaspor-samsunspor:20261212 | 1 | 0 | `7e730d24e6913b6f…` | `0e3383c494fae39e…` |
 | 2026-12-12 es.laliga2:2627:leganes-adceuta:20261212 | 1 | 0 | `7feb7fff89e21e5f…` | `06d4d7cb8268d435…` |
+| 2026-12-12 it.serie_b:2627:mantova-benevento:20261212 | 1 | 0 | `2f4344ca4aa352cd…` | `0da03b3c3d433473…` |
