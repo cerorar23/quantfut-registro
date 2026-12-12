@@ -943,3 +943,4 @@ Verificar: `python -m qf.publish.hashchain verify`
 | 2026-12-11 pt.primeira:2627:academicovi-arouca:20261211 | 1 | 0 | `b6466cc71269b48e…` | `4e03f347858944a1…` |
 | 2026-12-12 mx.liga_mx:2627:unampumas-america:20261212 | 1 | 0 | `a2c19808d4e4502c…` | `7886ac0002e5bad5…` |
 | 2026-12-12 | 43 | 0 | `b6f35cdf0d8a7c55…` | `8998447c219c2220…` |
+| 2026-12-12 tr.super_lig:2627:erzurumspor-kasmpasa:20261212 | 1 | 0 | `3e5b6ca9f6ece495…` | `c486a6d834fcb7e0…` |
