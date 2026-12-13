@@ -1015,3 +1015,4 @@ Verificar: `python -m qf.publish.hashchain verify`
 | 2026-12-13 it.serie_b:2627:avellino-empoli:20261213 | 1 | 0 | `661760f689d8a14f…` | `d069b1467a205031…` |
 | 2026-12-13 gb.premier_league:2627:coventry-astonvilla:20261213 | 1 | 0 | `372875c47f0a5c8a…` | `5cd790e4bef1dd74…` |
 | 2026-12-13 de.bundesliga:2627:hoffenheim-bayernmunic:20261213 | 1 | 0 | `fd35d55fa880ac9f…` | `a6cbfa239e674b29…` |
+| 2026-12-13 it.serie_a:2627:parma-fiorentina:20261213 | 1 | 0 | `83be5d6cd81dc71d…` | `46331a887ba94707…` |
