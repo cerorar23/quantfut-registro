@@ -1013,3 +1013,4 @@ Verificar: `python -m qf.publish.hashchain verify`
 | 2026-12-13 tr.super_lig:2627:fenerbahce-trabzonspor:20261213 | 1 | 0 | `2a942fff2d7c9dc9…` | `d384525837258eb3…` |
 | 2026-12-13 fr.ligue_1:2627:rennes-monaco:20261213 | 1 | 0 | `1138127e866764c1…` | `ee7b82ba5f8683d4…` |
 | 2026-12-13 it.serie_b:2627:avellino-empoli:20261213 | 1 | 0 | `661760f689d8a14f…` | `d069b1467a205031…` |
+| 2026-12-13 gb.premier_league:2627:coventry-astonvilla:20261213 | 1 | 0 | `372875c47f0a5c8a…` | `5cd790e4bef1dd74…` |
