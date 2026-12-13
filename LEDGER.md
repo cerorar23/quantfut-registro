@@ -1009,3 +1009,4 @@ Verificar: `python -m qf.publish.hashchain verify`
 | 2026-12-13 es.laliga2:2627:granada-girona:20261213 | 1 | 0 | `e481959f8851a760…` | `dc10b5148985f004…` |
 | 2026-12-13 pt.primeira:2627:moreirense-famalicao:20261213 | 1 | 0 | `6898b2c0c68f0deb…` | `1a4ccb647718db94…` |
 | 2026-12-13 pt.primeira:2627:casapia-nacional:20261213 | 1 | 0 | `1fdcf2dfcc0d97b5…` | `f3f108ccb9312f77…` |
+| 2026-12-13 nl.eredivisie:2627:azalkmaar-nijmegen:20261213 | 1 | 0 | `dcd2338b4d3f4f9f…` | `43b144e7f11f0f25…` |
