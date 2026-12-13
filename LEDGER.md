@@ -1021,3 +1021,4 @@ Verificar: `python -m qf.publish.hashchain verify`
 | 2026-12-13 es.laliga2:2627:mallorca-burgos:20261213 | 1 | 0 | `6e65b5cb0c3be07a…` | `e2a5be6d512a7918…` |
 | 2026-12-13 pt.primeira:2627:guimaraes-alverca:20261213 | 1 | 0 | `6547c3561a667a17…` | `07ace0d790c845dc…` |
 | 2026-12-13 it.serie_b:2627:modena-catanzaro:20261213 | 1 | 0 | `8bc532ba3d7e8fc0…` | `08785dde9f9098c1…` |
+| 2026-12-13 de.bundesliga:2627:werderbreme-leverkusen:20261213 | 1 | 0 | `829a07f1418dd2a4…` | `25e573b62def3e53…` |
