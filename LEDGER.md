@@ -1004,3 +1004,4 @@ Verificar: `python -m qf.publish.hashchain verify`
 | 2026-12-13 gb.premier_league:2627:arsenal-bournemouth:20261213 | 1 | 0 | `92fc5bdf2e95b18d…` | `d128672eee0b1726…` |
 | 2026-12-13 gb.premier_league:2627:brighton-everton:20261213 | 1 | 0 | `b97f1c7dfa2fa5de…` | `f92f6ee85382574c…` |
 | 2026-12-13 fr.ligue_1:2627:lorient-lille:20261213 | 1 | 0 | `b354483b657f7210…` | `f3827cf733a5dfab…` |
+| 2026-12-13 de.bundesliga:2627:mainz-freiburg:20261213 | 1 | 0 | `791b80231b3104cf…` | `0c8efab12dd05865…` |
