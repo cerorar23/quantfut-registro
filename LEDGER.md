@@ -995,3 +995,4 @@ Verificar: `python -m qf.publish.hashchain verify`
 | 2026-12-13 tr.super_lig:2627:rizespor-basaksehir:20261213 | 1 | 0 | `1d74b6c965080726…` | `b6c929fe675de408…` |
 | 2026-12-13 es.laliga2:2627:eibar-spgijon:20261213 | 1 | 0 | `4b516591df3955c1…` | `93c1a77523c56740…` |
 | 2026-12-13 nl.eredivisie:2627:groningen-feyenoord:20261213 | 1 | 0 | `aea9b6b2415799e5…` | `11fdf2fd60a661fc…` |
+| 2026-12-13 nl.eredivisie:2627:willemii-denhaag:20261213 | 1 | 0 | `a40c73dc3b7d3d66…` | `7e0696a671929cb9…` |
