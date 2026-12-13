@@ -1026,3 +1026,4 @@ Verificar: `python -m qf.publish.hashchain verify`
 | 2026-12-13 nl.eredivisie:2627:ajax-cambuur:20261213 | 1 | 0 | `44a9f188336a18be…` | `48221d1892f98199…` |
 | 2026-12-13 it.serie_a:2627:napoli-milan:20261213 | 1 | 0 | `871e14273f1e0401…` | `5f250292a41c68b1…` |
 | 2026-12-13 fr.ligue_1:2627:lyon-marseille:20261213 | 1 | 0 | `29c0a7a7fa6002ec…` | `51a5fcb2de6fcc27…` |
+| 2026-12-13 es.laliga:2627:realmadrid-osasuna:20261213 | 1 | 0 | `c366208c4d9cd957…` | `3111d6548969a4e8…` |
