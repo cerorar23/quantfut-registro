@@ -988,3 +988,4 @@ Verificar: `python -m qf.publish.hashchain verify`
 | 2026-12-13 us.mls:2627:vancouverwh-stlouiscit:20261213 | 1 | 0 | `e1553cd719cf9309…` | `8b69d049fc033193…` |
 | 2026-12-13 | 42 | 0 | `659a6a702ba39218…` | `99cba0f7b7f93013…` |
 | 2026-12-13 tr.super_lig:2627:kocaelispor-genclerbirli:20261213 | 1 | 0 | `a5e0c4ba1efa3d2d…` | `95e791ac62846534…` |
+| 2026-12-13 nl.eredivisie:2627:psveindhove-telstar:20261213 | 1 | 0 | `61c7f691ae6a721c…` | `e72bfc16baccb39a…` |
