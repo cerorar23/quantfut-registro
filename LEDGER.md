@@ -1017,3 +1017,4 @@ Verificar: `python -m qf.publish.hashchain verify`
 | 2026-12-13 de.bundesliga:2627:hoffenheim-bayernmunic:20261213 | 1 | 0 | `fd35d55fa880ac9f…` | `a6cbfa239e674b29…` |
 | 2026-12-13 it.serie_a:2627:parma-fiorentina:20261213 | 1 | 0 | `83be5d6cd81dc71d…` | `46331a887ba94707…` |
 | 2026-12-13 es.laliga:2627:sociedad-getafe:20261213 | 1 | 0 | `4dd68b8725baf798…` | `546feaa70ddbe8d8…` |
+| 2026-12-13 es.laliga2:2627:cordoba-castellon:20261213 | 1 | 0 | `2586d34100dcbb36…` | `05a02bec1e2b0063…` |
