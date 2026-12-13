@@ -1025,3 +1025,4 @@ Verificar: `python -m qf.publish.hashchain verify`
 | 2026-12-13 gb.premier_league:2627:crystalpala-manchesteru:20261213 | 1 | 0 | `9c7bc8ebd27a87a7…` | `671351682549f3d6…` |
 | 2026-12-13 nl.eredivisie:2627:ajax-cambuur:20261213 | 1 | 0 | `44a9f188336a18be…` | `48221d1892f98199…` |
 | 2026-12-13 it.serie_a:2627:napoli-milan:20261213 | 1 | 0 | `871e14273f1e0401…` | `5f250292a41c68b1…` |
+| 2026-12-13 fr.ligue_1:2627:lyon-marseille:20261213 | 1 | 0 | `29c0a7a7fa6002ec…` | `51a5fcb2de6fcc27…` |
