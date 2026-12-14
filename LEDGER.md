@@ -1034,3 +1034,4 @@ Verificar: `python -m qf.publish.hashchain verify`
 | 2026-12-14 it.serie_a:2627:atalanta-genoa:20261214 | 1 | 0 | `ff09cefb208b730e…` | `835c43cc9dc3929c…` |
 | 2026-12-14 es.laliga2:2627:eldense-andorra:20261214 | 1 | 0 | `94a3c94f1adc7871…` | `4b85b937a9a8aea5…` |
 | 2026-12-14 it.serie_a:2627:juventus-monza:20261214 | 1 | 0 | `eebe6b0801b8db2f…` | `4d28c78b864981e3…` |
+| 2026-12-14 gb.premier_league:2627:hull-tottenham:20261214 | 1 | 0 | `c3889accdb3ad5e4…` | `57606b1a0af6e99c…` |
