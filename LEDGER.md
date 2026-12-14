@@ -1030,3 +1030,4 @@ Verificar: `python -m qf.publish.hashchain verify`
 | 2026-12-13 es.laliga2:2627:valladolid-tenerife:20261213 | 1 | 0 | `23d32276e48c9a73…` | `35b655294b97b1cc…` |
 | 2026-12-13 pt.primeira:2627:porto-estrela:20261213 | 1 | 0 | `5eec57b36fc73e0b…` | `6549827ffa12650e…` |
 | 2026-12-14 | 7 | 0 | `f3bc92a43b640e8e…` | `dd5775926f943b8e…` |
+| 2026-12-14 tr.super_lig:2627:gaziantepfk-besiktas:20261214 | 1 | 0 | `53d909e6d14f177e…` | `002b9ac66307fe97…` |
