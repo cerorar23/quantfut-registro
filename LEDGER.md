@@ -1029,3 +1029,4 @@ Verificar: `python -m qf.publish.hashchain verify`
 | 2026-12-13 es.laliga:2627:realmadrid-osasuna:20261213 | 1 | 0 | `c366208c4d9cd957…` | `3111d6548969a4e8…` |
 | 2026-12-13 es.laliga2:2627:valladolid-tenerife:20261213 | 1 | 0 | `23d32276e48c9a73…` | `35b655294b97b1cc…` |
 | 2026-12-13 pt.primeira:2627:porto-estrela:20261213 | 1 | 0 | `5eec57b36fc73e0b…` | `6549827ffa12650e…` |
+| 2026-12-14 | 7 | 0 | `f3bc92a43b640e8e…` | `dd5775926f943b8e…` |
