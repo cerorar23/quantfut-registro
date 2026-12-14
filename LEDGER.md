@@ -1036,3 +1036,4 @@ Verificar: `python -m qf.publish.hashchain verify`
 | 2026-12-14 it.serie_a:2627:juventus-monza:20261214 | 1 | 0 | `eebe6b0801b8db2f…` | `4d28c78b864981e3…` |
 | 2026-12-14 gb.premier_league:2627:hull-tottenham:20261214 | 1 | 0 | `c3889accdb3ad5e4…` | `57606b1a0af6e99c…` |
 | 2026-12-14 es.laliga:2627:espanol-celta:20261214 | 1 | 0 | `cd3c031ec26a6ea9…` | `f648f72aa7eb350e…` |
+| 2026-12-14 pt.primeira:2627:benfica-spbraga:20261214 | 1 | 0 | `2c8bc46907fc8e42…` | `f80569171430795c…` |
