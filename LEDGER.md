@@ -1038,3 +1038,4 @@ Verificar: `python -m qf.publish.hashchain verify`
 | 2026-12-14 es.laliga:2627:espanol-celta:20261214 | 1 | 0 | `cd3c031ec26a6ea9…` | `f648f72aa7eb350e…` |
 | 2026-12-14 pt.primeira:2627:benfica-spbraga:20261214 | 1 | 0 | `2c8bc46907fc8e42…` | `f80569171430795c…` |
 | 2026-12-15 2369b3af-f3c3-49b4-bcf4-7ef14900baab | 0 | 1 | `a53aeb2b57841943…` | `cb3530cf40961b6d…` |
+| 2026-12-16 3b8ede67-e27f-4b66-8b9f-f86fcc9457c8 | 0 | 1 | `dea70b88b5e39984…` | `8d7d2f8f70464cfb…` |
