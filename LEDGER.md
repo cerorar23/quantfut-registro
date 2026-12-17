@@ -1042,3 +1042,4 @@ Verificar: `python -m qf.publish.hashchain verify`
 | 2026-12-16 | 0 | 0 | `6398fbfd8975880e…` | `58306eb9abafbf0e…` |
 | 2026-12-16 92106762-2595-46cc-9042-b4b19112d374 | 0 | 1 | `50b7d20dbe87cb97…` | `dfcefa3f42663c76…` |
 | 2026-12-16 2a7a8989-73da-4507-b140-ff483bac615d | 0 | 1 | `0a8175df6e645d7f…` | `c3ec10cd56b99ba8…` |
+| 2026-12-17 | 0 | 0 | `aa2507fffde795ae…` | `0dbe597c1f6dce5f…` |
