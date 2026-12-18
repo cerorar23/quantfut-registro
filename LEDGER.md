@@ -1053,3 +1053,4 @@ Verificar: `python -m qf.publish.hashchain verify`
 | 2026-12-18 it.serie_a:2627:frosinone-lazio:20261218 | 1 | 0 | `4e595a935269cf57…` | `a0865d8ed76ac5c2…` |
 | 2026-12-18 nl.eredivisie:2627:telstar-willemii:20261218 | 1 | 0 | `b129db1ed3ae65be…` | `b43bd7ee72b96f8a…` |
 | 2026-12-18 it.serie_b:2627:verona-cremonese:20261218 | 1 | 0 | `e5d64eb6100858b4…` | `0a300a5152d4f49d…` |
+| 2026-12-18 de.bundesliga:2627:bayernmunic-werderbreme:20261218 | 1 | 0 | `90a9785d05bb7230…` | `6f034bfb3ba1154b…` |
