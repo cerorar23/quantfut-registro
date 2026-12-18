@@ -1049,3 +1049,4 @@ Verificar: `python -m qf.publish.hashchain verify`
 | 2026-12-18 90f433ff-d0a6-4946-ae2f-7d1657b4e250 | 0 | 1 | `50e8b48cbc34ca09…` | `a3f2da88affb53b2…` |
 | 2026-12-18 | 9 | 0 | `1d8f5c25ded3371b…` | `962605ce7d2d62c9…` |
 | 2026-12-18 tr.super_lig:2627:kasmpasa-fenerbahce:20261218 | 1 | 0 | `89dd7624bb317cb1…` | `e4b1212a731a88e7…` |
+| 2026-12-18 tr.super_lig:2627:amed-goztepe:20261218 | 1 | 0 | `dad19a5d7b890f87…` | `51786868860c776d…` |
