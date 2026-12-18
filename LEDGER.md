@@ -1050,3 +1050,4 @@ Verificar: `python -m qf.publish.hashchain verify`
 | 2026-12-18 | 9 | 0 | `1d8f5c25ded3371b…` | `962605ce7d2d62c9…` |
 | 2026-12-18 tr.super_lig:2627:kasmpasa-fenerbahce:20261218 | 1 | 0 | `89dd7624bb317cb1…` | `e4b1212a731a88e7…` |
 | 2026-12-18 tr.super_lig:2627:amed-goztepe:20261218 | 1 | 0 | `dad19a5d7b890f87…` | `51786868860c776d…` |
+| 2026-12-18 it.serie_a:2627:frosinone-lazio:20261218 | 1 | 0 | `4e595a935269cf57…` | `a0865d8ed76ac5c2…` |
