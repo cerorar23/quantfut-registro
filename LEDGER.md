@@ -1068,3 +1068,4 @@ Verificar: `python -m qf.publish.hashchain verify`
 | 2026-12-19 it.serie_b:2627:benevento-pisa:20261219 | 1 | 0 | `f29525d74f3fa03e…` | `21d1bd44b82b458a…` |
 | 2026-12-19 it.serie_b:2627:vicenzavirt-sudtirol:20261219 | 1 | 0 | `ae2f4cae482104dc…` | `b53a446ff3ef09d1…` |
 | 2026-12-19 de.bundesliga:2627:augsburg-paderborn:20261219 | 1 | 0 | `f31ae83bfa4b649c…` | `dab23e6bdd2a8aa6…` |
+| 2026-12-19 de.bundesliga:2627:leverkusen-einfrankfur:20261219 | 1 | 0 | `0ef70ed31a865387…` | `17e1d134e13b63ba…` |
