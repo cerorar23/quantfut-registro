@@ -1078,3 +1078,4 @@ Verificar: `python -m qf.publish.hashchain verify`
 | 2026-12-19 es.laliga2:2627:adceuta-eibar:20261219 | 1 | 0 | `571fc21830432603…` | `d2bb715111563001…` |
 | 2026-12-19 nl.eredivisie:2627:excelsior-azalkmaar:20261219 | 1 | 0 | `752643ff6c0d252d…` | `e3359a063dd565db…` |
 | 2026-12-19 it.serie_b:2627:empoli-sampdoria:20261219 | 1 | 0 | `0aa95399e6fd8d3a…` | `5c6d397beeb2ddba…` |
+| 2026-12-19 it.serie_a:2627:milan-como:20261219 | 1 | 0 | `6e08577698336241…` | `9e5fa91b74d0aea6…` |
