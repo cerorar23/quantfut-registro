@@ -1055,3 +1055,4 @@ Verificar: `python -m qf.publish.hashchain verify`
 | 2026-12-18 it.serie_b:2627:verona-cremonese:20261218 | 1 | 0 | `e5d64eb6100858b4…` | `0a300a5152d4f49d…` |
 | 2026-12-18 de.bundesliga:2627:bayernmunic-werderbreme:20261218 | 1 | 0 | `90a9785d05bb7230…` | `6f034bfb3ba1154b…` |
 | 2026-12-18 it.serie_a:2627:lecce-internaziona:20261218 | 1 | 0 | `d8c857e8bf12e397…` | `e89592c14e002bc7…` |
+| 2026-12-19 us.mls:2627:vancouverwh-newengland:20261219 | 1 | 0 | `08a784c6f7c2222c…` | `f2f53b38cd279db5…` |
