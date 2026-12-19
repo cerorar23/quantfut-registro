@@ -1063,3 +1063,4 @@ Verificar: `python -m qf.publish.hashchain verify`
 | 2026-12-19 es.laliga:2627:sevilla-racingsanta:20261219 | 1 | 0 | `64f86955db63c9f2…` | `5fb85cfbba89d40c…` |
 | 2026-12-19 tr.super_lig:2627:basaksehir-erzurumspor:20261219 | 1 | 0 | `119bd06e8f3f4238…` | `b01056027f4072e9…` |
 | 2026-12-19 es.laliga2:2627:sabadell-laspalmas:20261219 | 1 | 0 | `12a1794be931d237…` | `182e91037e4e4f5d…` |
+| 2026-12-19 it.serie_b:2627:padova-cesena:20261219 | 1 | 0 | `e6c07c0b9c930c02…` | `b22e3fc29f958e4e…` |
