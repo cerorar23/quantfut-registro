@@ -1071,3 +1071,4 @@ Verificar: `python -m qf.publish.hashchain verify`
 | 2026-12-19 de.bundesliga:2627:leverkusen-einfrankfur:20261219 | 1 | 0 | `0ef70ed31a865387…` | `17e1d134e13b63ba…` |
 | 2026-12-19 de.bundesliga:2627:mainz-koln:20261219 | 1 | 0 | `00426647c6bdf560…` | `c5b8bf2fb52ca81d…` |
 | 2026-12-19 de.bundesliga:2627:elversberg-hamburg:20261219 | 1 | 0 | `6150162b2c5e0d16…` | `347035459e40de16…` |
+| 2026-12-19 gb.premier_league:2627:leeds-fulham:20261219 | 1 | 0 | `cad27465ab7d4b3d…` | `7be51506e9675f1a…` |
