@@ -1076,3 +1076,4 @@ Verificar: `python -m qf.publish.hashchain verify`
 | 2026-12-19 gb.premier_league:2627:bournemouth-coventry:20261219 | 1 | 0 | `ce98965cb01a28f9…` | `8d33c300b2d2df84…` |
 | 2026-12-19 es.laliga:2627:valencia-espanol:20261219 | 1 | 0 | `8dd28a771c2e4811…` | `41b69359f14cef75…` |
 | 2026-12-19 es.laliga2:2627:adceuta-eibar:20261219 | 1 | 0 | `571fc21830432603…` | `d2bb715111563001…` |
+| 2026-12-19 nl.eredivisie:2627:excelsior-azalkmaar:20261219 | 1 | 0 | `752643ff6c0d252d…` | `e3359a063dd565db…` |
