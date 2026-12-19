@@ -1086,3 +1086,4 @@ Verificar: `python -m qf.publish.hashchain verify`
 | 2026-12-19 es.laliga:2627:osasuna-villarreal:20261219 | 1 | 0 | `7a524dafed888f31…` | `f4534627db089390…` |
 | 2026-12-19 nl.eredivisie:2627:forsittard-spartarotte:20261219 | 1 | 0 | `1aca806148bbc3c1…` | `0c42ed9a1e926848…` |
 | 2026-12-19 pt.primeira:2627:alverca-gilvicente:20261219 | 1 | 0 | `cc164c71f52b553b…` | `207ae034ef5cd705…` |
+| 2026-12-19 it.serie_b:2627:ascoli-modena:20261219 | 1 | 0 | `eaba7d4882228640…` | `7e4ee6de65002129…` |
