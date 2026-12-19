@@ -1061,3 +1061,4 @@ Verificar: `python -m qf.publish.hashchain verify`
 | 2026-12-19 tr.super_lig:2627:konyaspor-eyupspor:20261219 | 1 | 0 | `8d08785c9102093b…` | `5a907b4c43910d21…` |
 | 2026-12-19 gb.premier_league:2627:brentford-newcastle:20261219 | 1 | 0 | `35a3acbe111cc752…` | `56837e066ca0b637…` |
 | 2026-12-19 es.laliga:2627:sevilla-racingsanta:20261219 | 1 | 0 | `64f86955db63c9f2…` | `5fb85cfbba89d40c…` |
+| 2026-12-19 tr.super_lig:2627:basaksehir-erzurumspor:20261219 | 1 | 0 | `119bd06e8f3f4238…` | `b01056027f4072e9…` |
