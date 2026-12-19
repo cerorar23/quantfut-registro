@@ -1083,3 +1083,4 @@ Verificar: `python -m qf.publish.hashchain verify`
 | 2026-12-19 de.bundesliga:2627:rbleipzig-dortmund:20261219 | 1 | 0 | `6a204a57cc72bf78…` | `c5186c67e7df0762…` |
 | 2026-12-19 es.laliga2:2627:realsocieda-cordoba:20261219 | 1 | 0 | `74b8808adef99da8…` | `91c1b1155ea7794f…` |
 | 2026-12-19 es.laliga2:2627:burgos-girona:20261219 | 1 | 0 | `b7f4aa537bd2aa81…` | `d5e0f9fe53dbc5ea…` |
+| 2026-12-19 es.laliga:2627:osasuna-villarreal:20261219 | 1 | 0 | `7a524dafed888f31…` | `f4534627db089390…` |
