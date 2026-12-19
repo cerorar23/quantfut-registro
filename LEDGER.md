@@ -1058,3 +1058,4 @@ Verificar: `python -m qf.publish.hashchain verify`
 | 2026-12-19 us.mls:2627:vancouverwh-newengland:20261219 | 1 | 0 | `08a784c6f7c2222c…` | `f2f53b38cd279db5…` |
 | 2026-12-19 mx.liga_mx:2627:monterrey-america:20261219 | 1 | 0 | `69427d96a2260a58…` | `d3ed9cb19441dbbe…` |
 | 2026-12-19 | 35 | 0 | `c2bd02838c43bc1c…` | `688675dcb652d687…` |
+| 2026-12-19 tr.super_lig:2627:konyaspor-eyupspor:20261219 | 1 | 0 | `8d08785c9102093b…` | `5a907b4c43910d21…` |
