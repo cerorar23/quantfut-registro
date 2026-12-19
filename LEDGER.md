@@ -1087,3 +1087,4 @@ Verificar: `python -m qf.publish.hashchain verify`
 | 2026-12-19 nl.eredivisie:2627:forsittard-spartarotte:20261219 | 1 | 0 | `1aca806148bbc3c1…` | `0c42ed9a1e926848…` |
 | 2026-12-19 pt.primeira:2627:alverca-gilvicente:20261219 | 1 | 0 | `cc164c71f52b553b…` | `207ae034ef5cd705…` |
 | 2026-12-19 it.serie_b:2627:ascoli-modena:20261219 | 1 | 0 | `eaba7d4882228640…` | `7e4ee6de65002129…` |
+| 2026-12-19 it.serie_a:2627:roma-juventus:20261219 | 1 | 0 | `2477f25fe0184f57…` | `769227d50df6c432…` |
