@@ -1066,3 +1066,4 @@ Verificar: `python -m qf.publish.hashchain verify`
 | 2026-12-19 it.serie_b:2627:padova-cesena:20261219 | 1 | 0 | `e6c07c0b9c930c02…` | `b22e3fc29f958e4e…` |
 | 2026-12-19 it.serie_b:2627:carrarese-avellino:20261219 | 1 | 0 | `a7182322c732d46c…` | `24bb10ea0844fbb3…` |
 | 2026-12-19 it.serie_b:2627:benevento-pisa:20261219 | 1 | 0 | `f29525d74f3fa03e…` | `21d1bd44b82b458a…` |
+| 2026-12-19 it.serie_b:2627:vicenzavirt-sudtirol:20261219 | 1 | 0 | `ae2f4cae482104dc…` | `b53a446ff3ef09d1…` |
