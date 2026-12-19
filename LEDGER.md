@@ -1090,3 +1090,4 @@ Verificar: `python -m qf.publish.hashchain verify`
 | 2026-12-19 it.serie_a:2627:roma-juventus:20261219 | 1 | 0 | `2477f25fe0184f57…` | `769227d50df6c432…` |
 | 2026-12-19 nl.eredivisie:2627:utrecht-heerenveen:20261219 | 1 | 0 | `97ad421765060bed…` | `efdf8d75da57b273…` |
 | 2026-12-19 es.laliga2:2627:almeria-valladolid:20261219 | 1 | 0 | `ffd2e41c9b7201c4…` | `00cd59b9ffc31825…` |
+| 2026-12-19 es.laliga:2627:barcelona-sociedad:20261219 | 1 | 0 | `073266ac5e673cbe…` | `4d193aea242caf47…` |
