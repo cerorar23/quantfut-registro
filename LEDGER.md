@@ -1110,3 +1110,4 @@ Verificar: `python -m qf.publish.hashchain verify`
 | 2026-12-20 it.serie_b:2627:catanzaro-arezzo:20261220 | 1 | 0 | `5127666c0a712206…` | `3d9d243671c87da3…` |
 | 2026-12-20 de.bundesliga:2627:freiburg-stuttgart:20261220 | 1 | 0 | `e643557033dc8e18…` | `42179522f9b2cf18…` |
 | 2026-12-20 es.laliga:2627:celta-athmadrid:20261220 | 1 | 0 | `771e61743dbb65d7…` | `7ebfaa106b56cba9…` |
+| 2026-12-20 es.laliga2:2627:tenerife-oviedo:20261220 | 1 | 0 | `47ac693cd7c1b6a7…` | `2e1595e24d11ff63…` |
