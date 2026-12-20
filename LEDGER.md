@@ -1123,3 +1123,4 @@ Verificar: `python -m qf.publish.hashchain verify`
 | 2026-12-20 es.laliga2:2627:spgijon-leganes:20261220 | 1 | 0 | `20921347dbe7505e…` | `d2ec819e8aadb12c…` |
 | 2026-12-20 es.laliga2:2627:andorra-cadiz:20261220 | 1 | 0 | `7e403f1bf4d6cfc5…` | `e00e58b058b0c314…` |
 | 2026-12-20 pt.primeira:2627:estrela-maritimo:20261220 | 1 | 0 | `eda1992bbcd5bd64…` | `1c7be41881282b7a…` |
+| 2026-12-20 de.bundesliga:2627:schalke04-mgladbach:20261220 | 1 | 0 | `c2f58552cfe46ad7…` | `f0d51175a7acd489…` |
