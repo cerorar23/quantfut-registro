@@ -1094,3 +1094,4 @@ Verificar: `python -m qf.publish.hashchain verify`
 | 2026-12-19 pt.primeira:2627:arouca-casapia:20261219 | 1 | 0 | `87d2ede863a5e18d…` | `4f8858588445882e…` |
 | 2026-12-19 ar.primera:2627:riverplate-belgrano:20261219 | 1 | 0 | `73215bd61c27d409…` | `4bf2ffdb2e8d4554…` |
 | 2026-12-20 | 34 | 0 | `732baaad9242c20b…` | `0b309b472d1fe536…` |
+| 2026-12-20 tr.super_lig:2627:genclerbirli-corumfk:20261220 | 1 | 0 | `ee1ba237b1594541…` | `e9ee085f4a7b2f4b…` |
