@@ -1102,3 +1102,4 @@ Verificar: `python -m qf.publish.hashchain verify`
 | 2026-12-20 tr.super_lig:2627:samsunspor-gaziantepfk:20261220 | 1 | 0 | `e72bd4377773d8d6…` | `dce321b94cbce964…` |
 | 2026-12-20 nl.eredivisie:2627:cambuur-groningen:20261220 | 1 | 0 | `b6b3db85b3338814…` | `2a2803bf702f6071…` |
 | 2026-12-20 nl.eredivisie:2627:feyenoord-twente:20261220 | 1 | 0 | `5ebfc7222cf0a8dc…` | `a5e028217621c99e…` |
+| 2026-12-20 gb.premier_league:2627:brighton-ipswich:20261220 | 1 | 0 | `bf271e2895e28862…` | `8ddbc18d899e291e…` |
