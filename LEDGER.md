@@ -1116,3 +1116,4 @@ Verificar: `python -m qf.publish.hashchain verify`
 | 2026-12-20 tr.super_lig:2627:besiktas-rizespor:20261220 | 1 | 0 | `8cc9c82833414313…` | `5b81b25a6b391040…` |
 | 2026-12-20 it.serie_b:2627:palermo-virtusentel:20261220 | 1 | 0 | `85ae05f9d8e230e7…` | `6f428254c8f8724e…` |
 | 2026-12-20 gb.premier_league:2627:arsenal-manchesteru:20261220 | 1 | 0 | `d3933c120ad3cebc…` | `db12987084fbd87c…` |
+| 2026-12-20 de.bundesliga:2627:unionberlin-hoffenheim:20261220 | 1 | 0 | `d3762025580001d3…` | `76f0138bea768c3d…` |
