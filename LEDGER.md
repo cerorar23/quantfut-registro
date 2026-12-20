@@ -1099,3 +1099,4 @@ Verificar: `python -m qf.publish.hashchain verify`
 | 2026-12-20 it.serie_a:2627:fiorentina-bologna:20261220 | 1 | 0 | `206e7d255b729d4f…` | `8a4f264217407413…` |
 | 2026-12-20 es.laliga:2627:vallecano-malaga:20261220 | 1 | 0 | `0fedfdffd65320e0…` | `2035e7009e659955…` |
 | 2026-12-20 es.laliga2:2627:albacete-mallorca:20261220 | 1 | 0 | `ec0323f319766ba0…` | `8622a575ab31e60c…` |
+| 2026-12-20 tr.super_lig:2627:samsunspor-gaziantepfk:20261220 | 1 | 0 | `e72bd4377773d8d6…` | `dce321b94cbce964…` |
