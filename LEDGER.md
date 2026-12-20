@@ -1121,3 +1121,4 @@ Verificar: `python -m qf.publish.hashchain verify`
 | 2026-12-20 es.laliga:2627:alaves-elche:20261220 | 1 | 0 | `09dc9ef2e37536fc…` | `40f660403959873d…` |
 | 2026-12-20 es.laliga:2627:getafe-levante:20261220 | 1 | 0 | `d902e9ba7c1beedd…` | `b42d92a0bc319b10…` |
 | 2026-12-20 es.laliga2:2627:spgijon-leganes:20261220 | 1 | 0 | `20921347dbe7505e…` | `d2ec819e8aadb12c…` |
+| 2026-12-20 es.laliga2:2627:andorra-cadiz:20261220 | 1 | 0 | `7e403f1bf4d6cfc5…` | `e00e58b058b0c314…` |
