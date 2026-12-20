@@ -1105,3 +1105,4 @@ Verificar: `python -m qf.publish.hashchain verify`
 | 2026-12-20 gb.premier_league:2627:brighton-ipswich:20261220 | 1 | 0 | `bf271e2895e28862…` | `8ddbc18d899e291e…` |
 | 2026-12-20 gb.premier_league:2627:sunderland-crystalpala:20261220 | 1 | 0 | `d91c8d0a6922dcd3…` | `7e552b8728c1f7e2…` |
 | 2026-12-20 gb.premier_league:2627:nottmfores-everton:20261220 | 1 | 0 | `23663c18e645c63a…` | `bce36b0492c550e4…` |
+| 2026-12-20 it.serie_a:2627:torino-cagliari:20261220 | 1 | 0 | `f1e92185a4340371…` | `3950c02f150c9055…` |
