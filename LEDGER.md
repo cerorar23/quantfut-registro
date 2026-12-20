@@ -1098,3 +1098,4 @@ Verificar: `python -m qf.publish.hashchain verify`
 | 2026-12-20 nl.eredivisie:2627:nijmegen-denhaag:20261220 | 1 | 0 | `0a9d93773a16ea6a…` | `c2b4982b979401bd…` |
 | 2026-12-20 it.serie_a:2627:fiorentina-bologna:20261220 | 1 | 0 | `206e7d255b729d4f…` | `8a4f264217407413…` |
 | 2026-12-20 es.laliga:2627:vallecano-malaga:20261220 | 1 | 0 | `0fedfdffd65320e0…` | `2035e7009e659955…` |
+| 2026-12-20 es.laliga2:2627:albacete-mallorca:20261220 | 1 | 0 | `ec0323f319766ba0…` | `8622a575ab31e60c…` |
