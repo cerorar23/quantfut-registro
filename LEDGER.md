@@ -1100,3 +1100,4 @@ Verificar: `python -m qf.publish.hashchain verify`
 | 2026-12-20 es.laliga:2627:vallecano-malaga:20261220 | 1 | 0 | `0fedfdffd65320e0…` | `2035e7009e659955…` |
 | 2026-12-20 es.laliga2:2627:albacete-mallorca:20261220 | 1 | 0 | `ec0323f319766ba0…` | `8622a575ab31e60c…` |
 | 2026-12-20 tr.super_lig:2627:samsunspor-gaziantepfk:20261220 | 1 | 0 | `e72bd4377773d8d6…` | `dce321b94cbce964…` |
+| 2026-12-20 nl.eredivisie:2627:cambuur-groningen:20261220 | 1 | 0 | `b6b3db85b3338814…` | `2a2803bf702f6071…` |
