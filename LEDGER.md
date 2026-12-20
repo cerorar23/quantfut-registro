@@ -1113,3 +1113,4 @@ Verificar: `python -m qf.publish.hashchain verify`
 | 2026-12-20 es.laliga2:2627:tenerife-oviedo:20261220 | 1 | 0 | `47ac693cd7c1b6a7…` | `2e1595e24d11ff63…` |
 | 2026-12-20 pt.primeira:2627:nacional-moreirense:20261220 | 1 | 0 | `677a34e7ec743182…` | `5685ec11d8200531…` |
 | 2026-12-20 nl.eredivisie:2627:goaheadeag-ajax:20261220 | 1 | 0 | `2f2fbbf48764e992…` | `6715e0aefc399d12…` |
+| 2026-12-20 tr.super_lig:2627:besiktas-rizespor:20261220 | 1 | 0 | `8cc9c82833414313…` | `5b81b25a6b391040…` |
