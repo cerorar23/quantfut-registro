@@ -1127,3 +1127,4 @@ Verificar: `python -m qf.publish.hashchain verify`
 | 2026-12-20 it.serie_a:2627:atalanta-napoli:20261220 | 1 | 0 | `220ccfa2ec496618…` | `f099e7736157ad4b…` |
 | 2026-12-20 es.laliga:2627:lacoruna-realmadrid:20261220 | 1 | 0 | `a73cfaf8c321a940…` | `d0c7577d528ee15c…` |
 | 2026-12-20 es.laliga2:2627:castellon-granada:20261220 | 1 | 0 | `40aa0ff16455bb39…` | `555aee5e5515ee1d…` |
+| 2026-12-20 pt.primeira:2627:santaclara-guimaraes:20261220 | 1 | 0 | `3e088966a80196b3…` | `82a8e61a905ce2e4…` |
