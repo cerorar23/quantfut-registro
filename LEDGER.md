@@ -1093,3 +1093,4 @@ Verificar: `python -m qf.publish.hashchain verify`
 | 2026-12-19 es.laliga:2627:barcelona-sociedad:20261219 | 1 | 0 | `073266ac5e673cbe…` | `4d193aea242caf47…` |
 | 2026-12-19 pt.primeira:2627:arouca-casapia:20261219 | 1 | 0 | `87d2ede863a5e18d…` | `4f8858588445882e…` |
 | 2026-12-19 ar.primera:2627:riverplate-belgrano:20261219 | 1 | 0 | `73215bd61c27d409…` | `4bf2ffdb2e8d4554…` |
+| 2026-12-20 | 34 | 0 | `732baaad9242c20b…` | `0b309b472d1fe536…` |
