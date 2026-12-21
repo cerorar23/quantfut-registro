@@ -1130,3 +1130,4 @@ Verificar: `python -m qf.publish.hashchain verify`
 | 2026-12-20 pt.primeira:2627:santaclara-guimaraes:20261220 | 1 | 0 | `3e088966a80196b3…` | `82a8e61a905ce2e4…` |
 | 2026-12-21 | 6 | 0 | `bb49a6f65b10772e…` | `dc1bf3d583dcf828…` |
 | 2026-12-21 tr.super_lig:2627:trabzonspor-kocaelispor:20261221 | 1 | 0 | `f10a2894f4214913…` | `d8d5d6d67d84d2c2…` |
+| 2026-12-21 pt.primeira:2627:rioave-benfica:20261221 | 1 | 0 | `24f731889e57030e…` | `de8d799dbfcd0488…` |
