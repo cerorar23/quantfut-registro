@@ -1132,3 +1132,4 @@ Verificar: `python -m qf.publish.hashchain verify`
 | 2026-12-21 tr.super_lig:2627:trabzonspor-kocaelispor:20261221 | 1 | 0 | `f10a2894f4214913…` | `d8d5d6d67d84d2c2…` |
 | 2026-12-21 pt.primeira:2627:rioave-benfica:20261221 | 1 | 0 | `24f731889e57030e…` | `de8d799dbfcd0488…` |
 | 2026-12-21 es.laliga2:2627:celtadevig-eldense:20261221 | 1 | 0 | `dda5129238152b9e…` | `4b7dca9bcb40ba1a…` |
+| 2026-12-21 gb.premier_league:2627:chelsea-astonvilla:20261221 | 1 | 0 | `fcf38d3b82c54d21…` | `d3dd2a916f33cc75…` |
