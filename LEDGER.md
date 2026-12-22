@@ -1136,3 +1136,4 @@ Verificar: `python -m qf.publish.hashchain verify`
 | 2026-12-21 es.laliga:2627:athbilbao-betis:20261221 | 1 | 0 | `cfbf30a31a967647…` | `1ade06103e20f764…` |
 | 2026-12-21 pt.primeira:2627:famalicao-porto:20261221 | 1 | 0 | `a7bb69b7dcd913f5…` | `5d4df2f6e8906b5a…` |
 | 2026-12-22 | 1 | 0 | `9e51cbb4eb965375…` | `cc4e30cb656b9af3…` |
+| 2026-12-22 pt.primeira:2627:spbraga-academicovi:20261222 | 1 | 0 | `40e3677ed21b253a…` | `359388cb1e1b1c63…` |
