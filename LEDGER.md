@@ -1138,3 +1138,4 @@ Verificar: `python -m qf.publish.hashchain verify`
 | 2026-12-22 | 1 | 0 | `9e51cbb4eb965375…` | `cc4e30cb656b9af3…` |
 | 2026-12-22 pt.primeira:2627:spbraga-academicovi:20261222 | 1 | 0 | `40e3677ed21b253a…` | `359388cb1e1b1c63…` |
 | 2026-12-24 dd831ca8-de1a-4a22-a70a-d18b5a8d170c | 0 | 1 | `a5f4b266b9ba9025…` | `d1ff27efc35334b5…` |
+| 2026-12-24 026ba21e-aa1b-4b32-9ef7-8623829ad127 | 0 | 1 | `e4a246285c3d7f46…` | `c6f28cdb0c272640…` |
