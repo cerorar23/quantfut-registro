@@ -1137,3 +1137,4 @@ Verificar: `python -m qf.publish.hashchain verify`
 | 2026-12-21 pt.primeira:2627:famalicao-porto:20261221 | 1 | 0 | `a7bb69b7dcd913f5…` | `5d4df2f6e8906b5a…` |
 | 2026-12-22 | 1 | 0 | `9e51cbb4eb965375…` | `cc4e30cb656b9af3…` |
 | 2026-12-22 pt.primeira:2627:spbraga-academicovi:20261222 | 1 | 0 | `40e3677ed21b253a…` | `359388cb1e1b1c63…` |
+| 2026-12-24 dd831ca8-de1a-4a22-a70a-d18b5a8d170c | 0 | 1 | `a5f4b266b9ba9025…` | `d1ff27efc35334b5…` |
