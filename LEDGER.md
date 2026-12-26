@@ -1144,3 +1144,4 @@ Verificar: `python -m qf.publish.hashchain verify`
 | 2026-12-25 0cc8cbb2-e1f8-45e3-8e77-ac48baa748b8 | 0 | 1 | `09e383372f2336c4…` | `8a35b25a1d781599…` |
 | 2026-12-26 2e4812a5-182d-435e-97fd-d903ee4e2c2f | 0 | 1 | `8f879d732c0fb182…` | `5f60afcfce50636f…` |
 | 2026-12-26 | 8 | 0 | `e995e3fa8b8c51c5…` | `bb704a83baf2fe87…` |
+| 2026-12-26 gb.premier_league:2627:astonvilla-leeds:20261226 | 1 | 0 | `1f1e180e6e59eab7…` | `531351fdec0a9076…` |
