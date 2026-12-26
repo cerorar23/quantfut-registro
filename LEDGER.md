@@ -1145,3 +1145,4 @@ Verificar: `python -m qf.publish.hashchain verify`
 | 2026-12-26 2e4812a5-182d-435e-97fd-d903ee4e2c2f | 0 | 1 | `8f879d732c0fb182…` | `5f60afcfce50636f…` |
 | 2026-12-26 | 8 | 0 | `e995e3fa8b8c51c5…` | `bb704a83baf2fe87…` |
 | 2026-12-26 gb.premier_league:2627:astonvilla-leeds:20261226 | 1 | 0 | `1f1e180e6e59eab7…` | `531351fdec0a9076…` |
+| 2026-12-26 gb.premier_league:2627:everton-sunderland:20261226 | 1 | 0 | `c85a3d1ddf0c86ec…` | `fbae24ae4cc77ef1…` |
