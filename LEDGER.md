@@ -1152,3 +1152,4 @@ Verificar: `python -m qf.publish.hashchain verify`
 | 2026-12-26 it.serie_b:2627:avellino-juvestabia:20261226 | 1 | 0 | `f99dc7caa598f6ee…` | `653475817fbe6f9f…` |
 | 2026-12-26 gb.premier_league:2627:hull-liverpool:20261226 | 1 | 0 | `e8ebeaa2aed89e3c…` | `c1a4299f343896e9…` |
 | 2026-12-26 gb.premier_league:2627:newcastle-manchesterc:20261226 | 1 | 0 | `c9df467ea33b7fb6…` | `44906060c7ccce6d…` |
+| 2026-12-27 | 13 | 0 | `78109c73ada35d59…` | `51f77eecce99ac61…` |
