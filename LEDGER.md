@@ -1159,3 +1159,4 @@ Verificar: `python -m qf.publish.hashchain verify`
 | 2026-12-27 it.serie_b:2627:mantova-padova:20261227 | 1 | 0 | `2d134c7d2b0f2321…` | `23d9a89544ceed69…` |
 | 2026-12-27 it.serie_b:2627:catanzaro-empoli:20261227 | 1 | 0 | `ae30a34acc94fbba…` | `f49a35ecbecf41f5…` |
 | 2026-12-27 it.serie_b:2627:cremonese-ascoli:20261227 | 1 | 0 | `16d8f2acc833034f…` | `c6eb2f76baf53580…` |
+| 2026-12-27 it.serie_b:2627:virtusentel-benevento:20261227 | 1 | 0 | `8fbc89b717a72de3…` | `d3d815ec3f7f6ddf…` |
