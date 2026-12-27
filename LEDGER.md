@@ -1156,3 +1156,4 @@ Verificar: `python -m qf.publish.hashchain verify`
 | 2026-12-27 it.serie_b:2627:modena-palermo:20261227 | 1 | 0 | `b3e131cedcd205b7…` | `76ba46c524d86f8a…` |
 | 2026-12-27 gb.premier_league:2627:coventry-chelsea:20261227 | 1 | 0 | `6d2f52e63fbbdc13…` | `49b27b1e49766dd6…` |
 | 2026-12-27 it.serie_b:2627:sudtirol-carrarese:20261227 | 1 | 0 | `792787f08ef0de0b…` | `47b86a794fbb3e5c…` |
+| 2026-12-27 it.serie_b:2627:mantova-padova:20261227 | 1 | 0 | `2d134c7d2b0f2321…` | `23d9a89544ceed69…` |
