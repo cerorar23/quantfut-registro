@@ -1161,3 +1161,4 @@ Verificar: `python -m qf.publish.hashchain verify`
 | 2026-12-27 it.serie_b:2627:cremonese-ascoli:20261227 | 1 | 0 | `16d8f2acc833034f…` | `c6eb2f76baf53580…` |
 | 2026-12-27 it.serie_b:2627:virtusentel-benevento:20261227 | 1 | 0 | `8fbc89b717a72de3…` | `d3d815ec3f7f6ddf…` |
 | 2026-12-27 it.serie_b:2627:arezzo-vicenzavirt:20261227 | 1 | 0 | `e007fbd2ebded714…` | `cce512fa584055c6…` |
+| 2026-12-27 pt.primeira:2627:santaclara-estrela:20261227 | 1 | 0 | `c639b98fe1ae9055…` | `24fd995267e559da…` |
