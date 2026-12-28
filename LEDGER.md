@@ -1167,3 +1167,4 @@ Verificar: `python -m qf.publish.hashchain verify`
 | 2026-12-27 it.serie_b:2627:sampdoria-verona:20261227 | 1 | 0 | `40b4e1f4c290e905…` | `83fba8c1df78ce7a…` |
 | 2026-12-27 gb.premier_league:2627:crystalpala-arsenal:20261227 | 1 | 0 | `dc3a4b3205c8213f…` | `e8651dd8cc9d49da…` |
 | 2026-12-28 | 3 | 0 | `3cd49d7e7f0a83bd…` | `5241d07f7af24f10…` |
+| 2026-12-28 pt.primeira:2627:maritimo-spbraga:20261228 | 1 | 0 | `65aec728bcf160d8…` | `faf9e2d5eefc1669…` |
