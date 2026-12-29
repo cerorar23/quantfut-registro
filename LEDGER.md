@@ -1170,3 +1170,4 @@ Verificar: `python -m qf.publish.hashchain verify`
 | 2026-12-28 pt.primeira:2627:maritimo-spbraga:20261228 | 1 | 0 | `65aec728bcf160d8…` | `faf9e2d5eefc1669…` |
 | 2026-12-28 pt.primeira:2627:gilvicente-arouca:20261228 | 1 | 0 | `58a0062939c4706f…` | `e543631178d5ce0e…` |
 | 2026-12-28 pt.primeira:2627:porto-nacional:20261228 | 1 | 0 | `ba91bfc380167a5a…` | `618c281358659aac…` |
+| 2026-12-29 | 5 | 0 | `016486aee999494b…` | `f7bc18ab30ec2348…` |
