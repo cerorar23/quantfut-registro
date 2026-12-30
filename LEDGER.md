@@ -1179,3 +1179,4 @@ Verificar: `python -m qf.publish.hashchain verify`
 | 2026-12-30 | 8 | 0 | `442769bc338fa73a…` | `2e185a22d9b4eb91…` |
 | 2026-12-30 gb.premier_league:2627:fulham-arsenal:20261230 | 1 | 0 | `64f0fe9b751526a3…` | `b03d64bf8d07f4cf…` |
 | 2026-12-30 gb.premier_league:2627:coventry-brentford:20261230 | 1 | 0 | `a694385a4ad60ed5…` | `04fb9248609acd3c…` |
+| 2026-12-30 gb.premier_league:2627:newcastle-nottmfores:20261230 | 1 | 0 | `c594218bb047c6f9…` | `61c76e0651a3cef6…` |
