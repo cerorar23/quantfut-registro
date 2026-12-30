@@ -1182,3 +1182,4 @@ Verificar: `python -m qf.publish.hashchain verify`
 | 2026-12-30 gb.premier_league:2627:newcastle-nottmfores:20261230 | 1 | 0 | `c594218bb047c6f9…` | `61c76e0651a3cef6…` |
 | 2026-12-30 gb.premier_league:2627:crystalpala-bournemouth:20261230 | 1 | 0 | `5c75de73c8a5f483…` | `a3830d848937ea5c…` |
 | 2026-12-30 gb.premier_league:2627:manchesteru-sunderland:20261230 | 1 | 0 | `77eb5288d9d7a365…` | `c5b617864c58f94b…` |
+| 2026-12-30 gb.premier_league:2627:astonvilla-liverpool:20261230 | 1 | 0 | `40bfd7824cf844bb…` | `c9bec2a6d152099e…` |
