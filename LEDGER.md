@@ -1177,3 +1177,4 @@ Verificar: `python -m qf.publish.hashchain verify`
 | 2026-12-29 gb.premier_league:2627:everton-manchesterc:20261229 | 1 | 0 | `a4607fd11c79a164…` | `e36451a1fac42992…` |
 | 2026-12-29 pt.primeira:2627:benfica-splisbon:20261229 | 1 | 0 | `6752b907c4545aab…` | `30537659efa569f1…` |
 | 2026-12-30 | 8 | 0 | `442769bc338fa73a…` | `2e185a22d9b4eb91…` |
+| 2026-12-30 gb.premier_league:2627:fulham-arsenal:20261230 | 1 | 0 | `64f0fe9b751526a3…` | `b03d64bf8d07f4cf…` |
