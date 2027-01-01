@@ -1186,3 +1186,4 @@ Verificar: `python -m qf.publish.hashchain verify`
 | 2026-12-30 gb.premier_league:2627:ipswich-chelsea:20261230 | 1 | 0 | `79dd3ea6b553d88d…` | `b099fd183f980a2a…` |
 | 2026-12-30 pt.primeira:2627:estoril-alverca:20261230 | 1 | 0 | `cad5aa341c2276cd…` | `9afcb8c42dd35ba6…` |
 | 2026-12-31 | 0 | 0 | `b9f0248bf18cd8b4…` | `47d9e329faf50876…` |
+| 2027-01-01 | 1 | 0 | `ae8f59ae56df1517…` | `eee64a8a64e9dcfa…` |
