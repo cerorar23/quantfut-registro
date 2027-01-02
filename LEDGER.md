@@ -1194,3 +1194,4 @@ Verificar: `python -m qf.publish.hashchain verify`
 | 2027-01-02 es.laliga:2627:vallecano-athmadrid:20270102 | 1 | 0 | `3aa7ec037da439b3…` | `fa339bef3dfc6fe7…` |
 | 2027-01-02 es.laliga2:2627:eibar-realsocieda:20270102 | 1 | 0 | `16732259cecc5505…` | `bdffda01878f6766…` |
 | 2027-01-02 it.serie_a:2627:fiorentina-lazio:20270102 | 1 | 0 | `ba73e02283bafa0c…` | `3265a78df0d1b17a…` |
+| 2027-01-02 it.serie_a:2627:torino-venezia:20270102 | 1 | 0 | `78d275182403179e…` | `7553ef0afa5200b7…` |
