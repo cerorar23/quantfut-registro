@@ -1195,3 +1195,4 @@ Verificar: `python -m qf.publish.hashchain verify`
 | 2027-01-02 es.laliga2:2627:eibar-realsocieda:20270102 | 1 | 0 | `16732259cecc5505…` | `bdffda01878f6766…` |
 | 2027-01-02 it.serie_a:2627:fiorentina-lazio:20270102 | 1 | 0 | `ba73e02283bafa0c…` | `3265a78df0d1b17a…` |
 | 2027-01-02 it.serie_a:2627:torino-venezia:20270102 | 1 | 0 | `78d275182403179e…` | `7553ef0afa5200b7…` |
+| 2027-01-02 gb.premier_league:2627:liverpool-coventry:20270102 | 1 | 0 | `4322fe95c3284abb…` | `bd348c1c30248d5f…` |
