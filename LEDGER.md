@@ -1199,3 +1199,4 @@ Verificar: `python -m qf.publish.hashchain verify`
 | 2027-01-02 gb.premier_league:2627:nottmfores-fulham:20270102 | 1 | 0 | `727c1b644b4d5201…` | `c245e675449a7ad4…` |
 | 2027-01-02 gb.premier_league:2627:sunderland-hull:20270102 | 1 | 0 | `f85df7468151516f…` | `81ef627fd49b1aab…` |
 | 2027-01-02 gb.premier_league:2627:ipswich-arsenal:20270102 | 1 | 0 | `7576ee973f0f66b3…` | `d5617f12136ef11d…` |
+| 2027-01-02 gb.premier_league:2627:crystalpala-brentford:20270102 | 1 | 0 | `fa5d22c657bd44c0…` | `6cc8557488f4c26e…` |
