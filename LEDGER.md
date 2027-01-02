@@ -1201,3 +1201,4 @@ Verificar: `python -m qf.publish.hashchain verify`
 | 2027-01-02 gb.premier_league:2627:ipswich-arsenal:20270102 | 1 | 0 | `7576ee973f0f66b3…` | `d5617f12136ef11d…` |
 | 2027-01-02 gb.premier_league:2627:crystalpala-brentford:20270102 | 1 | 0 | `fa5d22c657bd44c0…` | `6cc8557488f4c26e…` |
 | 2027-01-02 es.laliga:2627:levante-valencia:20270102 | 1 | 0 | `9afa532935b76d4e…` | `61af53da5a6c5259…` |
+| 2027-01-02 es.laliga2:2627:girona-sabadell:20270102 | 1 | 0 | `9aa260d508fe86e8…` | `e517bd52e3df548a…` |
