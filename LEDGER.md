@@ -1191,3 +1191,4 @@ Verificar: `python -m qf.publish.hashchain verify`
 | 2027-01-02 | 26 | 0 | `840435b16f59d080…` | `6785ffe6b77c4eaa…` |
 | 2027-01-02 it.serie_a:2627:cagliari-genoa:20270102 | 1 | 0 | `9edd282853b856c3…` | `4a724b55a3757594…` |
 | 2027-01-02 gb.premier_league:2627:brighton-manchesteru:20270102 | 1 | 0 | `e35e3fb0a3862877…` | `1b71b53a580f9511…` |
+| 2027-01-02 es.laliga:2627:vallecano-athmadrid:20270102 | 1 | 0 | `3aa7ec037da439b3…` | `fa339bef3dfc6fe7…` |
